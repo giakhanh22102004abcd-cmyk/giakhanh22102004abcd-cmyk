@@ -34,6 +34,8 @@ Em thích những bài toán có người dùng thật: chị Nhân sự cần b
 
 ### Tinh thần của em: chịu khó học, học xong là đem ra dùng
 
+Kiến thức chuyên môn của em vẫn đang được bồi đắp từng ngày, nhưng em vững ở những mặt còn lại: dẫn nhóm, giao tiếp, tự học và làm ra sản phẩm có người dùng thật.
+
 | **55 khóa** | **1000 / 1000** | **6 / 6 mảng** | **Mỗi tuần** |
 |:---:|:---:|:---:|:---:|
 | Tự học thêm ngoài giờ trên lớp, từ năm nhất đến năm cuối | Điểm AI VIETNAM AIO-2026; em học đến khi hiểu, không dừng ở mức qua môn | Mỗi mảng em học đều đã đem vào ít nhất một dự án thật | Em thử công cụ AI mới và dùng ngay trong công việc làm video cho khách |
@@ -150,14 +152,14 @@ Trưởng ban Mentor · Đại học FPT Đà Nẵng: đào tạo mentor, điề
 
 ## 05 · Chứng chỉ · 55 khóa học trên Coursera
 
-Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, AI có trách nhiệm.
+Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, AI có trách nhiệm. Mỗi chứng chỉ đều có mã xác minh công khai của Coursera.
 
 <table>
 <tr>
-<td width="25%"><img src="assets/certs/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /><br/><b>Big Data Specialization</b><br/><sub>UC San Diego · 11/2025 · 6 khóa</sub></td>
-<td width="25%"><img src="assets/certs/BKLV4059JH0D.jpg" width="100%" alt="Mathematics for ML" /><br/><b>Mathematics for Machine Learning</b><br/><sub>Imperial College London · 10/2024 · 3 khóa</sub></td>
-<td width="25%"><img src="assets/certs/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /><br/><b>AI Foundations for Everyone</b><br/><sub>IBM · 05/2024 · 4 khóa</sub></td>
-<td width="25%"><img src="assets/certs/LZJ5QRYSZMTJ.jpg" width="100%" alt="CertNexus" /><br/><b>Certified Ethical Emerging Technologist</b><br/><sub>CertNexus · 11/2024 · 6 khóa</sub></td>
+<td width="25%"><img src="assets/certs/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /><br/><b>Big Data Specialization</b><br/><sub>UC San Diego · 11/2025 · 6 khóa</sub><br/><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM">Xác minh ↗</a></td>
+<td width="25%"><img src="assets/certs/BKLV4059JH0D.jpg" width="100%" alt="Mathematics for ML" /><br/><b>Mathematics for Machine Learning</b><br/><sub>Imperial College London · 10/2024 · 3 khóa</sub><br/><a href="https://coursera.org/verify/specialization/BKLV4059JH0D">Xác minh ↗</a></td>
+<td width="25%"><img src="assets/certs/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /><br/><b>AI Foundations for Everyone</b><br/><sub>IBM · 05/2024 · 4 khóa</sub><br/><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ">Xác minh ↗</a></td>
+<td width="25%"><img src="assets/certs/LZJ5QRYSZMTJ.jpg" width="100%" alt="CertNexus" /><br/><b>Certified Ethical Emerging Technologist</b><br/><sub>CertNexus · 11/2024 · 6 khóa</sub><br/><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ">Xác minh ↗</a></td>
 </tr>
 </table>
 
@@ -173,20 +175,20 @@ Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, A
 <details>
 <summary><b>Bảng tổng hợp 12 chương trình</b></summary>
 
-| Chương trình | Đơn vị | Số khóa | Hoàn thành |
-|---|---|:---:|---|
-| Big Data Specialization | UC San Diego | 6 | 11/2025 |
-| Mathematics for Machine Learning | Imperial College London | 3 | 10/2024 |
-| IBM Full Stack Software Developer | IBM | 12 | 06/2025 |
-| AI Foundations for Everyone | IBM | 4 | 05/2024 |
-| AI For Everyone | DeepLearning.AI | 1 | 07/2025 |
-| Dự án XGBoost và Keras Tuner | Coursera | 2 | 10/2025 |
-| Ethics in the Age of AI | LearnQuest | 4 | 11/2024 |
-| CertNexus Certified Ethical Emerging Technologist | CertNexus | 6 | 11/2024 |
-| Software Development Lifecycle | University of Minnesota | 4 | 03/2025 |
-| Dynamic Public Speaking | University of Washington | 4 | 04/2023 |
-| Academic Skills for University Success | University of Sydney | 5 | 01/2024 |
-| Academic English | Tsinghua University | 4 | 04/2023 |
+| Chương trình | Đơn vị | Số khóa | Hoàn thành | Xác minh |
+|---|---|:---:|---|---|
+| Big Data Specialization | UC San Diego | 6 | 11/2025 | [Coursera ↗](https://coursera.org/verify/specialization/SEMHHLSW9TDM) |
+| Mathematics for Machine Learning | Imperial College London | 3 | 10/2024 | [Coursera ↗](https://coursera.org/verify/specialization/BKLV4059JH0D) |
+| IBM Full Stack Software Developer | IBM | 12 | 06/2025 | — |
+| AI Foundations for Everyone | IBM | 4 | 05/2024 | [Coursera ↗](https://coursera.org/verify/specialization/E7N9VZX3P7ZZ) |
+| AI For Everyone | DeepLearning.AI | 1 | 07/2025 | — |
+| Dự án XGBoost và Keras Tuner | Coursera | 2 | 10/2025 | — |
+| Ethics in the Age of AI | LearnQuest | 4 | 11/2024 | [Coursera ↗](https://coursera.org/verify/specialization/I3NCKK6WQSRA) |
+| CertNexus Certified Ethical Emerging Technologist | CertNexus | 6 | 11/2024 | [Coursera ↗](https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ) |
+| Software Development Lifecycle | University of Minnesota | 4 | 03/2025 | [Coursera ↗](https://coursera.org/verify/specialization/ITP0S3R6T630) |
+| Dynamic Public Speaking | University of Washington | 4 | 04/2023 | [Coursera ↗](https://coursera.org/verify/specialization/RTZHPG5SHNRA) |
+| Academic Skills for University Success | University of Sydney | 5 | 01/2024 | [Coursera ↗](https://coursera.org/verify/specialization/DCGXEAPMUWFN) |
+| Academic English | Tsinghua University | 4 | 04/2023 | — |
 
 </details>
 

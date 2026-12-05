@@ -200,10 +200,13 @@ Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, A
 
 Anh/chị tiện đọc ở đâu thì mở ở đó, nội dung ở cả ba nơi đều thống nhất với nhau.
 
-| Portfolio PDF | Notion | GitHub |
-|:---:|:---:|:---:|
-| <img src="assets/photos/portfolio-cover.jpg" width="100%" alt="Portfolio PDF" /> | **9**<br/>case study chi tiết | **1.390**<br/>bài kiểm thử tự động |
-| 22 trang, tiện gửi kèm hồ sơ<br/>[Mở PDF →](Dang-Gia-Khanh-Portfolio.pdf) | Bài toán, bài báo gốc, kết quả, bài học<br/>[Mở Notion →](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) | AttendSift 542 · Notebook 423 · AI-bproduction 182 · Stroke 128 · Retail 115<br/>[Xem các repo →](https://github.com/giakhanh22102004abcd-cmyk?tab=repositories) |
+<table>
+<tr>
+<td width="33%" align="center"><img src="assets/photos/c/pf-pdf.jpg" width="100%" alt="Portfolio PDF" /><br/><b>Portfolio PDF</b><br/>22 trang, tiện gửi kèm hồ sơ<br/><a href="Dang-Gia-Khanh-Portfolio.pdf"><b>Mở PDF →</b></a></td>
+<td width="33%" align="center"><img src="assets/photos/c/pf-notion.jpg" width="100%" alt="Notion" /><br/><b>Notion</b><br/>Case study chi tiết từng dự án<br/><a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><b>Mở Notion →</b></a></td>
+<td width="33%" align="center"><img src="assets/photos/c/pf-github.jpg" width="100%" alt="GitHub" /><br/><b>GitHub</b><br/>Mã nguồn và README chạy được<br/><a href="https://github.com/giakhanh22102004abcd-cmyk?tab=repositories"><b>Xem các repo →</b></a></td>
+</tr>
+</table>
 
 ---
 

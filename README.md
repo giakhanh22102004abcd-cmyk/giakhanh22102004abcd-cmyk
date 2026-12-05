@@ -25,7 +25,7 @@ Bachelor of Artificial Intelligence, FPT University Da Nang (expected 2027)
 
 ---
 
-## The story in four chapters
+## The story in five chapters
 
 ### 1 · The spreadsheet nobody could read
 
@@ -45,7 +45,14 @@ Every day, many people post check-ins, leave notices, late arrivals and overtime
 An LLM reads the messages, but it never has the last word: rules check every record, and unclear cases go to a person instead of being guessed. The output is a 5-sheet Excel file, backed by **542 automated tests**.
 [Source code](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI)
 
-### 3 · When the biggest model lost
+### 3 · One link instead of a hundred messages
+
+Every ad client wants something different, and the popular video formats keep multiplying. Collecting the brief used to mean long back-and-forth chats, and AI video models often drew the client's product wrong.
+
+With **AI-bproduction**, the business just sends the client one web link. The client browses sample videos, picks one of 9 popular formats and fills in a questionnaire made for that format, in Vietnamese, Japanese or English, with real product photos. The request flows straight into the production studio, the AI video is generated automatically with Gemini and Veo, and each segment can be fine-tuned on its own before delivery, so one weak shot never means redoing the whole film. 32 prompt checks run before any paid call.
+[Source code](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction)
+
+### 4 · When the biggest model lost
 
 Our task: listen to a beehive and tell what state the hive is in. The obvious move was to fine-tune the biggest model available, a Vision Transformer, on Log-Mel spectrograms.
 
@@ -56,7 +63,7 @@ We compared three routes instead: end-to-end deep learning (ViT, EfficientNet, R
 <img src="assets/photos/kaggle-beehive.jpg" width="300" alt="Presenting the beehive results" /><br/>
 <sub>Presenting our results · code is being cleaned up for release</sub>
 
-### 4 · Teaching other people
+### 5 · Teaching other people
 
 At **FPTU AI & Robotics Challenge 2025** I was Head of Mentors at FPT University Da Nang. I trained the campus mentors, who then coached high-school teams in the Generative AI round. I also served on the organizing committee (certified), refereed the Robotics round, and gave the mechanical talk at the bootcamp.
 
@@ -77,9 +84,9 @@ The team I led won the **Rising Potential Award** and ranked first of 5 campuses
 
 | Topic | Where to read more |
 |---|---|
-| Why LightGBM on CNN features beat a fine-tuned ViT on bee sounds | Chapter 3 · Beehive project |
+| Why LightGBM on CNN features beat a fine-tuned ViT on bee sounds | Chapter 4 · Beehive project |
 | How to keep an LLM from inventing attendance records | Chapter 2 · AttendSift AI |
-| How to catch a bad AI video prompt *before* paying for the generation | [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction): 32 checks run before any paid call |
+| How to catch a bad AI video prompt *before* paying for the generation | Chapter 3 · [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
 | Finding 80% of stroke cases when only 4.87% of the data is positive | [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer): AUC-PR, recall, SHAP |
 | Why a forecast should be validated over time, not with a random split | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main): rolling backtest, +17.7% |
 
@@ -103,7 +110,7 @@ I was team lead on every one: planning and tracking the work, choosing the appro
 | 04 | **Durian Leaf Disease** | 6 classes, ~2,559 images, no deep learning | F1 **0.82** | soon |
 | 05 | **YOLO11 Human & Head Detection** | Detect people and estimate near / medium / far | Pipeline used as Computer Vision course material | soon |
 | 06 | **Khánh AI Notebook** | Search lecture PDFs without losing their structure | **95.6%** test coverage, ~4 ms search | [repo](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) |
-| 07 | **AI-bproduction** | Client brief to AI ad video that stays true to the real product | 32 prompt checks before paid calls | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
+| 07 | **AI-bproduction** | One link for the client; AI video generated and fine-tuned shot by shot | 32 prompt checks before paid calls | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
 | 08 | **AttendSift AI** | Monthly timesheet, overtime and leave from daily chat messages | **542** tests passing | [repo](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
 | 09 | **TTS Manager** | Intern tracking for HR from a Google Sheet | 88-session engine, 12-week forecast | [repo](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
 

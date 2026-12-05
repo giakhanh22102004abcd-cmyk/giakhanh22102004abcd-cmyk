@@ -4,150 +4,174 @@
 
 # ĐẶNG GIA KHÁNH
 
-**AI Engineer Intern · I turn messy, manual work into AI tools people actually use**<br/>
-Bachelor of Artificial Intelligence, FPT University Da Nang (expected 2027)
+**AI Engineer Intern · Trưởng nhóm AI, giải bài toán thật cho doanh nghiệp**<br/>
+Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng
 
 <a href="mailto:giakhanh22102004abcd@gmail.com"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
 <a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
 <a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
 
-</div>
-
----
-
-<div align="center">
-
-| **3** | **Top 1 / 5** | **0.8052** | **55** |
+| **9** | **4** | **55** | **1.390** |
 |:---:|:---:|:---:|:---:|
-| tools with real users | campuses, AI round, team I led | Macro-F1, where a small model beat ViT | courses learned on my own |
+| dự án, vai trò trưởng nhóm | bài toán doanh nghiệp | khóa học Coursera | bài kiểm thử tự động |
 
 </div>
 
 ---
 
-I have followed generative AI since its early days, trying and learning many kinds of it: language models, image generation, video generation and voice. I test each new tool, then bring what actually works into my projects and my weekly ad-video work.
+## 01 · Em là ai
 
-## The story in five chapters
+> *Em chưa phải người giỏi chuyên môn nhất nhóm, nhưng em là người giữ cho cả nhóm cùng về đích.*
 
-### 1 · The spreadsheet nobody could read
+Trong cả 9 dự án, em làm trưởng nhóm: chia việc và theo dõi tiến độ, chọn hướng và so sánh mô hình bằng số liệu, dùng công cụ AI hỗ trợ viết code rồi tự kiểm tra kết quả, viết báo cáo và thuyết trình.
 
-Our HR colleague tracked every intern in one long Google Sheet. To answer three questions she had to scroll through it by hand: *who is finishing soon, how many sessions are left, whose profile is missing a school or major?*
+Từ những ngày đầu AI tạo sinh xuất hiện, em đã tham gia và học hỏi rất nhiều loại AI: mô hình ngôn ngữ, tạo ảnh, tạo video, giọng đọc. Em thử từng công cụ mới, rồi đem cái dùng được vào dự án và công việc hằng tuần.
 
-I led the team that built **TTS Manager**. It syncs both ways with her Sheet, counts the 88 sessions automatically, lists who ends soon and who has missing data, and forecasts staffing 12 weeks ahead. She keeps working in her Sheet; the app does the scanning.
+Em thích những bài toán có người dùng thật: chị Nhân sự cần biết ai sắp hết thực tập, phòng kế toán cần tổng hợp chấm công, khách hàng cần video đúng sản phẩm. Em rất mong có cơ hội làm **AI Engineer Intern**, để được học cách làm những việc này ở quy mô doanh nghiệp.
 
-<img src="assets/photos/hr-dashboard.jpg" width="100%" alt="TTS Manager dashboard" /><br/>
-<sub>Dashboard with sample data, no company data · [Source code](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-)</sub>
+**Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến). AI VIETNAM AIO-2026: 920/1000 và 1000/1000.<br/>
+**Đang làm:** bộ phận AI tại B Productions, làm video quảng cáo cho khách hàng mỗi tuần.
 
-### 2 · Hundreds of chat messages a day, one monthly timesheet
+| Kỹ năng | |
+|---|---|
+| **Ngôn ngữ** | Python (chính), JavaScript, Java, SQL |
+| **Học máy** | LightGBM, SVM, Random Forest, PCA, t-SNE, Optuna |
+| **Thị giác và âm thanh** | CNN, ViT, EfficientNet, YOLO11, Log-Mel |
+| **LLM và AI tạo sinh** | Claude API, Gemini, Veo, prompt engineering |
+| **Đánh giá mô hình** | AUC-PR, Macro-F1, MAE, R², rolling backtest, SHAP |
+| **Kỹ thuật phần mềm** | pytest, Docker, Flask, Streamlit, PostgreSQL, Apps Script |
+| **Dẫn dắt** | Chia việc, theo dõi tiến độ, đào tạo mentor, thuyết trình |
 
-Every day, many people post check-ins, leave notices, late arrivals and overtime in Chatwork. Nobody can keep track of all of it by hand, and at the end of the month it was hard to say exactly why someone's hours went up or down.
-
-**AttendSift AI** gathers every message from the first to the last day of the month and turns it into one clear picture: hours worked, overtime, leave that is deducted, extra hours that are added, for both collaborators and official staff. Every added or deducted hour comes with its reason and a link back to the original message, so payroll can check it in seconds.
-
-An LLM reads the messages, but it never has the last word: rules check every record, and unclear cases go to a person instead of being guessed. The output is a 5-sheet Excel file, backed by **542 automated tests**.
-[Source code](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI)
-
-### 3 · One link instead of a hundred messages
-
-Every ad client wants something different, and the popular video formats keep multiplying. Collecting the brief used to mean long back-and-forth chats, and AI video models often drew the client's product wrong.
-
-With **AI-bproduction**, the business just sends the client one web link. The client browses sample videos, picks one of 9 popular formats and fills in a questionnaire made for that format, in Vietnamese, Japanese or English, with real product photos. The request flows straight into the production studio, the AI video is generated automatically with Gemini and Veo, and each segment can be fine-tuned on its own before delivery, so one weak shot never means redoing the whole film. 32 prompt checks run before any paid call.
-[Source code](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction)
-
-### 4 · When the biggest model lost
-
-Our task: listen to a beehive and tell what state the hive is in. The obvious move was to fine-tune the biggest model available, a Vision Transformer, on Log-Mel spectrograms.
-
-We compared three routes instead: end-to-end deep learning (ViT, EfficientNet, RegNet), a hybrid (pretrained CNN features + LightGBM/SVM), and an ensemble. **The hybrid won, with Macro-F1 0.8052.** With moderate data, a large model memorises; a CNN that extracts patterns plus a gradient-boosted classifier that decides was more stable.
-
-> Lesson I carry into every project: the most complex model is not always the best. How you represent the data, and which metric you trust, decide the result.
-
-<img src="assets/photos/kaggle-beehive.jpg" width="300" alt="Presenting the beehive results" /><br/>
-<sub>Presenting our results · code is being cleaned up for release</sub>
-
-### 5 · Teaching other people
-
-At **FPTU AI & Robotics Challenge 2025** I was Head of Mentors at FPT University Da Nang. I trained the campus mentors, who then coached high-school teams in the Generative AI round. I also served on the organizing committee (certified), refereed the Robotics round, and gave the mechanical talk at the bootcamp.
-
-The team I led won the **Rising Potential Award** and ranked first of 5 campuses in the AI round; a team I guided took **Third Prize**. In their public post, the team wrote that I was *“extremely serious, careful and precise when working”*.
-
-<table>
-<tr>
-<td width="25%"><img src="assets/photos/c/btc-certificate.jpg" width="100%" alt="Organizer certificate" /></td>
-<td width="25%"><img src="assets/photos/c/referee.jpg" width="100%" alt="Referee" /></td>
-<td width="25%"><img src="assets/photos/c/third-prize-story.jpg" width="100%" alt="Third prize" /></td>
-<td width="25%"><img src="assets/photos/c/arena.jpg" width="100%" alt="Arena" /></td>
-</tr>
-</table>
+**Người từng làm việc cùng em nói gì:** trong bài đăng công khai tháng 7/2025, đội VIBE (THPT Đakrông, Quảng Trị) kể rằng khi làm việc em *"cực kỳ nghiêm túc, kỹ càng và chuẩn chỉnh"*.
 
 ---
 
-## Stories I'd be glad to walk you through
+## 02 · Bài toán doanh nghiệp
 
-| Topic | Where to read more |
-|---|---|
-| Why LightGBM on CNN features beat a fine-tuned ViT on bee sounds | Chapter 4 · Beehive project |
-| How to keep an LLM from inventing attendance records | Chapter 2 · AttendSift AI |
-| How to catch a bad AI video prompt *before* paying for the generation | Chapter 3 · [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
-| Finding 80% of stroke cases when only 4.87% of the data is positive | [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer): AUC-PR, recall, SHAP |
-| Why a forecast should be validated over time, not with a random split | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main): rolling backtest, +17.7% |
+**Bốn việc đang làm tay, em dẫn nhóm làm công cụ thay.** Mỗi dòng là một bộ phận thật, một vấn đề thật và kết quả em đo được.
 
-I would be happy to run a live demo of any project you would like to see.
+| Bộ phận | Vấn đề | Cách giải | Kết quả | Bằng chứng |
+|---|---|---|---|---|
+| **Chấm công**<br/>Nhân sự | Mỗi ngày rất nhiều người nhắn tin báo công, nghỉ, tăng ca; không tổng hợp xuể bằng tay | Web gom tin cả tháng: LLM trích xuất, luật kiểm tra, người duyệt ca mơ hồ | Bảng công tháng: OT, nghỉ bị trừ, giờ được cộng có lý do; tách CTV và chính thức | [AttendSift AI](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
+| **Quản lý thực tập sinh**<br/>Nhân sự | Tự đếm buổi, tự dò ai sắp hết thực tập, hồ sơ thiếu trường, ngành | Ứng dụng đồng bộ hai chiều Google Sheet, tự tính 88 buổi, nhắc việc | Thấy ngay ai sắp kết thúc, ai thiếu dữ liệu, dự báo 12 tuần | [TTS Manager](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
+| **Video quảng cáo**<br/>Sản xuất | Mỗi khách một yêu cầu, nhắn qua lại nhiều lần; AI dễ vẽ lệch sản phẩm thật | Chỉ cần gửi web: khách chọn 1 trong 9 thể loại, điền bộ câu hỏi; yêu cầu tự vào xưởng, Gemini và Veo tạo video | Video tạo tự động, tinh chỉnh từng đoạn; chặn 32 loại lỗi prompt trước khi tốn phí | [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
+| **Dự báo doanh thu**<br/>Kinh doanh | Cần dự báo doanh thu và giá vốn theo ngày cho 548 ngày | LightGBM kết hợp mô hình mùa vụ, kiểm định theo thời gian | Doanh thu dự báo sát thực tế hơn 17.7% sau ensemble | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
+
+<img src="assets/photos/hr-dashboard.jpg" width="100%" alt="TTS Manager" /><br/>
+<sub>TTS Manager chạy với dữ liệu mẫu, không chứa dữ liệu thật của công ty.</sub>
+
+---
+
+## 03 · Dự án AI · Chín dự án, một vai trò: trưởng nhóm
+
+Mỗi dự án có trang chi tiết trên [Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4): bài toán, cơ sở học thuật, cách làm, kết quả và giới hạn.
+
+| # | Dự án | Lĩnh vực | Điểm nổi bật | Số liệu | Mã nguồn |
+|---|---|---|---|---|---|
+| 01 | **Stroke Risk Explainer** | Explainable ML | Recall 80% trên dữ liệu chỉ có 4.87% ca dương tính | ROC-AUC 0.833 · AUC-PR 0.229 | [repo](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) |
+| 02 | **Phân loại âm thanh tổ ong** | Audio AI | Mô hình Hybrid gọn nhẹ vượt các mô hình Deep Learning lớn | Macro-F1 0.8052 | sắp có |
+| 03 | **Dự báo doanh thu bán lẻ** | Chuỗi thời gian | Ensemble cải thiện dự báo doanh thu 17.7%, không rò rỉ dữ liệu | +17.7% · R² 0.787 | [repo](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
+| 04 | **Phân loại bệnh lá sầu riêng** | Computer Vision | Chỉ dùng đặc trưng thủ công vẫn đạt F1 0.82 | F1 0.82 · 5 mô hình | sắp có |
+| 05 | **YOLO11 phát hiện người và đầu** | Computer Vision | Pipeline trọn vẹn được dùng làm bài thực hành môn Computer Vision | 2 lớp · 3 mức xa gần | sắp có |
+| 06 | **Khánh AI Notebook** | Document AI | Tìm kiếm khoảng 4 ms, độ phủ kiểm thử 95.6% | 423 bài test | [repo](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) |
+| 07 | **AI-bproduction** | Generative AI | Gửi web cho khách, video AI tự tạo và chỉnh được từng đoạn | 9 thể loại · 182 bài test | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
+| 08 | **AttendSift AI** | LLM Extraction | Gom tin nhắn cả tháng thành bảng công, OT và nghỉ có lý do | 542 bài test | [repo](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
+| 09 | **TTS Manager** | HR Automation | Nhân sự thấy ngay ai sắp kết thúc, ai thiếu hồ sơ, tuần nào hụt người | 88 buổi · 12 tuần | [repo](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
+
+<table>
+<tr>
+<td width="50%"><img src="assets/photos/c/yolo-output.jpg" width="100%" alt="YOLO11" /><br/><sub>Đầu ra thật của YOLO11: khung người kèm độ tin cậy</sub></td>
+<td width="50%"><img src="assets/photos/c/retail-forecast-chart.jpg" width="100%" alt="Dự báo doanh thu" /><br/><sub>Dự báo thật 23 ngày đầu năm 2023</sub></td>
+</tr>
+</table>
+
+**Cách em dẫn một dự án AI:** 1 · chọn đúng thước đo cho dữ liệu lệch → 2 · luôn có mô hình đơn giản để so → 3 · thử 3 đến 5 cách → 4 · chống rò rỉ, kiểm thử tự động → 5 · nói rõ vì sao và sai ở đâu.
+
+Nếu anh/chị muốn xem dự án chạy thật, em rất sẵn lòng demo trực tiếp dự án anh/chị chọn ạ.
 
 <div align="center">
-<a href="mailto:giakhanh22102004abcd@gmail.com?subject=Demo%20request"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
+<a href="mailto:giakhanh22102004abcd@gmail.com?subject=H%E1%BA%B9n%20demo%20d%E1%BB%B1%20%C3%A1n"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
 </div>
 
 ---
 
-## All 9 projects
+## 04 · Dẫn dắt · FPTU AI & Robotics Challenge 2025
 
-I was team lead on every one: planning and tracking the work, choosing the approach, comparing models, building with AI coding tools and checking the results with tests.
+Trưởng ban Mentor · Đại học FPT Đà Nẵng: đào tạo mentor, điều phối, trọng tài và hỗ trợ kỹ thuật.
 
-| # | Project | Problem it answers | Key result | Code |
-|---|---|---|---|---|
-| 01 | **Stroke Risk Explainer** | Stroke risk when only 4.87% of patients are positive | ROC-AUC **0.833**, recall **80%** | [repo](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) |
-| 02 | **Beehive Audio Classification** | Hive state from sound alone | Macro-F1 **0.8052** | soon |
-| 03 | **Retail Revenue Forecasting** | Daily revenue and cost of goods for 548 days | **+17.7%** revenue, R² **0.787** | [repo](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
-| 04 | **Durian Leaf Disease** | 6 classes, ~2,559 images, no deep learning | F1 **0.82** | soon |
-| 05 | **YOLO11 Human & Head Detection** | Detect people and estimate near / medium / far | Pipeline used as Computer Vision course material | soon |
-| 06 | **Khánh AI Notebook** | Search lecture PDFs without losing their structure | **95.6%** test coverage, ~4 ms search | [repo](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) |
-| 07 | **AI-bproduction** | One link for the client; AI video generated and fine-tuned shot by shot | 32 prompt checks before paid calls | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
-| 08 | **AttendSift AI** | Monthly timesheet, overtime and leave from daily chat messages | **542** tests passing | [repo](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
-| 09 | **TTS Manager** | Intern tracking for HR from a Google Sheet | 88-session engine, 12-week forecast | [repo](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
+| Em đã làm gì | Kết quả |
+|---|---|
+| **01** · Đào tạo đội ngũ mentor tại cơ sở; các mentor về hướng dẫn học sinh THPT ở vòng AI tạo sinh | **Giải Ba** · Đội Faifo AI, THPT Trần Quý Cáp, Hội An · vòng AI Programming |
+| **02** · Hướng dẫn chi tiết thể lệ và cách thi; đội được hướng dẫn vào vòng chung kết toàn quốc 5 cơ sở | **Rising Potential** · Đội em trực tiếp dẫn dắt · vòng AI Programming |
+| **03** · Ban tổ chức (có chứng nhận) và trọng tài vòng Robotics | **Chung kết** · Golden Ticket vòng chung kết toàn quốc, 08/2025 |
+| **04** · Hỗ trợ sửa chữa robot, diễn giả phần cơ khí tại Bootcamp FARC | **Top 1 / 5 cơ sở** · Đội em dẫn dắt ở vòng AI |
 
 <table>
 <tr>
-<td width="50%"><img src="assets/photos/c/yolo-output.jpg" width="100%" alt="YOLO11 output" /><br/><sub>Real YOLO11 output: person boxes with confidence</sub></td>
-<td width="50%"><img src="assets/photos/c/retail-forecast-chart.jpg" width="100%" alt="Retail forecast" /><br/><sub>Real forecast for the first 23 days of 2023</sub></td>
+<td width="25%"><img src="assets/photos/c/arena.jpg" width="100%" alt="Sân thi" /></td>
+<td width="25%"><img src="assets/photos/c/btc-certificate.jpg" width="100%" alt="Chứng nhận Ban tổ chức" /></td>
+<td width="25%"><img src="assets/photos/c/referee.jpg" width="100%" alt="Trọng tài" /></td>
+<td width="25%"><img src="assets/photos/c/third-prize-story.jpg" width="100%" alt="Giải Ba" /></td>
 </tr>
 </table>
-
----
-
-## Learned properly, then used for real
-
-| Area | Where I learned it | Where I used it |
-|---|---|---|
-| Math for ML | Mathematics for Machine Learning · Imperial College London | PCA for durian leaves, model comparison for beehive audio |
-| Machine learning | Machine Learning With Big Data · UC San Diego; AI VIETNAM AIO-2026 (1000/1000) | LightGBM for retail, stroke and beehive |
-| Big data | Big Data Specialization, 6 courses · UC San Diego | A full month of chat messages in AttendSift AI |
-| Generative AI | AI Foundations · IBM; AI For Everyone · DeepLearning.AI | LLM extraction, Gemini + Veo video pipeline |
-| Responsible AI | Ethics in the Age of AI · LearnQuest; CertNexus Ethical Emerging Technologist | SHAP explanations, human review of unclear cases |
-| Software engineering | IBM Full Stack Developer, 12 courses; SDLC · University of Minnesota | 542 tests, TTS Manager in daily use |
-| Communication | Dynamic Public Speaking · University of Washington; Academic Skills · University of Sydney | Training mentors, presenting results |
 
 <details>
-<summary><b>All certificates: 55 courses, 12 programs</b></summary>
+<summary><b>Xem thêm: Đại sứ sinh viên, Next Leader, KHKT (5 hoạt động)</b></summary>
 
-| Program | Provider | Courses | Completed |
-|---|---|---|---|
+| Thời gian | Hoạt động | Kết quả |
+|---|---|---|
+| 2025 | **Next Leader · Đại sứ và trưởng xe** | Dẫn đội THPT Gia Hội đạt Giải Nhất |
+| 2023 · 2024 | **Open Day Đại học FPT** | Dẫn đội đạt Giải Nhất hai năm liền |
+| 02/2025 | **FPTU Gen AI Day 2025** | Cộng tác viên Ban tổ chức |
+| 2022 – 2023 | **Đại sứ sinh viên FPT Quy Nhơn** | Tư vấn tuyển sinh tại các trường THPT |
+| 2025 | **Cuộc thi Toán IQ-GMAT** | Cán bộ coi thi |
+
+**KHKT:** Hỗ trợ đội Khoa học Kỹ thuật · THPT Chuyên Lê Khiết, Quảng Ngãi. Đề tài thiết bị rèn luyện và đánh giá kỹ năng sơ cứu dị vật đường thở: Giải Nhất cấp trường năm học 2026–2027, được chọn thi cấp tỉnh.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/photos/c/giahoi-first.jpg" width="100%" alt="Gia Hội Giải Nhất" /></td>
+<td width="50%"><img src="assets/photos/c/nextleader-crowd.jpg" width="100%" alt="Next Leader" /></td>
+</tr>
+</table>
+
+</details>
+
+---
+
+## 05 · Chứng chỉ · 55 khóa học trên Coursera
+
+Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, AI có trách nhiệm.
+
+<table>
+<tr>
+<td width="25%"><img src="assets/certs/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /><br/><b>Big Data Specialization</b><br/><sub>UC San Diego · 11/2025 · 6 khóa</sub></td>
+<td width="25%"><img src="assets/certs/BKLV4059JH0D.jpg" width="100%" alt="Mathematics for ML" /><br/><b>Mathematics for Machine Learning</b><br/><sub>Imperial College London · 10/2024 · 3 khóa</sub></td>
+<td width="25%"><img src="assets/certs/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /><br/><b>AI Foundations for Everyone</b><br/><sub>IBM · 05/2024 · 4 khóa</sub></td>
+<td width="25%"><img src="assets/certs/LZJ5QRYSZMTJ.jpg" width="100%" alt="CertNexus" /><br/><b>Certified Ethical Emerging Technologist</b><br/><sub>CertNexus · 11/2024 · 6 khóa</sub></td>
+</tr>
+</table>
+
+| Mảng | Học bài bản ở đâu | Đã dùng thật ở |
+|---|---|---|
+| **Toán và học máy** | Mathematics for ML · Imperial; Machine Learning With Big Data · UC San Diego | LightGBM dự báo doanh thu và rủi ro đột quỵ; PCA cho lá sầu riêng |
+| **Thị giác và âm thanh** | AI VIETNAM AIO-2026, 1000/1000; dự án Keras Tuner · Coursera | YOLO11 phát hiện người; ViT, EfficientNet nghe tiếng tổ ong |
+| **Dữ liệu lớn** | Big Data Specialization, 6 khóa · UC San Diego | Tin nhắn chấm công cả tháng; 548 ngày doanh thu bán lẻ |
+| **AI tạo sinh và LLM** | AI Foundations · IBM; AI For Everyone · DeepLearning.AI | LLM trích xuất chấm công; Gemini và Veo làm video quảng cáo |
+| **AI có trách nhiệm** | Ethics in the Age of AI · LearnQuest; Ethical Technologist · CertNexus | SHAP giải thích dự đoán; người duyệt ca mơ hồ thay vì máy đoán |
+| **Kỹ thuật phần mềm** | IBM Full Stack, 12 khóa; Software Development Lifecycle · Minnesota | 542 bài kiểm thử tự động; TTS Manager phòng Nhân sự đang dùng |
+
+<details>
+<summary><b>Bảng tổng hợp 12 chương trình</b></summary>
+
+| Chương trình | Đơn vị | Số khóa | Hoàn thành |
+|---|---|:---:|---|
 | Big Data Specialization | UC San Diego | 6 | 11/2025 |
 | Mathematics for Machine Learning | Imperial College London | 3 | 10/2024 |
 | IBM Full Stack Software Developer | IBM | 12 | 06/2025 |
 | AI Foundations for Everyone | IBM | 4 | 05/2024 |
 | AI For Everyone | DeepLearning.AI | 1 | 07/2025 |
-| XGBoost + Keras Tuner guided projects | Coursera | 2 | 10/2025 |
+| Dự án XGBoost và Keras Tuner | Coursera | 2 | 10/2025 |
 | Ethics in the Age of AI | LearnQuest | 4 | 11/2024 |
 | CertNexus Certified Ethical Emerging Technologist | CertNexus | 6 | 11/2024 |
 | Software Development Lifecycle | University of Minnesota | 4 | 03/2025 |
@@ -155,39 +179,34 @@ I was team lead on every one: planning and tracking the work, choosing the appro
 | Academic Skills for University Success | University of Sydney | 5 | 01/2024 |
 | Academic English | Tsinghua University | 4 | 04/2023 |
 
-Also: AIO-2026 (920/1000, 1000/1000) · Second Prize, ICJS Hackathon · AIT Awards AI Competition 10/2025 · Leadership Training 2025.
-
 </details>
 
-<details>
-<summary><b>More leadership: ambassador, Next Leader, science fair</b></summary>
-
-- Next Leader 2025: ambassador and bus lead, led Gia Hoi High School to **First Prize**
-- Open Day First Prize, 2023 and 2024 · FPT Quy Nhon student ambassador 2022–2023
-- Organizing collaborator, FPTU Gen AI Day 2025 · exam proctor, IQ-GMAT math contest
-- Science fair support, Le Khiet High School for the Gifted: **First Prize** at school level 2026–2027, selected for the provincial round
-
-<table>
-<tr>
-<td width="50%"><img src="assets/photos/c/nextleader-crowd.jpg" width="100%" alt="Next Leader" /></td>
-<td width="50%"><img src="assets/photos/c/giahoi-first.jpg" width="100%" alt="Gia Hoi First Prize" /></td>
-</tr>
-</table>
-
-</details>
+**Thành tích khác:** AI VIETNAM AIO-2026: 920/1000 và 1000/1000 · Leadership Training 2025, Đại học FPT Đà Nẵng · Chứng nhận Ban tổ chức FPTU AI & Robotics Challenge 2025 · AIT Awards AI Competition, 10/2025 · Giải Nhì ICJS Hackathon
 
 ---
 
-## Thank you for reading
+## 06 · Portfolio · Ba nơi xem chi tiết công việc của em
 
-I am looking for an **AI Engineer Intern** role and would love to hear from you. Just drop me an email, and I will reply with a one-page CV and my available times. In the interview, I am glad to demo whichever project you choose.
+Anh/chị tiện đọc ở đâu thì mở ở đó, nội dung ở cả ba nơi đều thống nhất với nhau.
+
+| Portfolio PDF | Notion | GitHub |
+|:---:|:---:|:---:|
+| <img src="assets/photos/portfolio-cover.jpg" width="100%" alt="Portfolio PDF" /> | **9**<br/>case study chi tiết | **1.390**<br/>bài kiểm thử tự động |
+| 22 trang, tiện gửi kèm hồ sơ<br/>[Mở PDF →](Dang-Gia-Khanh-Portfolio.pdf) | Bài toán, bài báo gốc, kết quả, bài học<br/>[Mở Notion →](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) | AttendSift 542 · Notebook 423 · AI-bproduction 182 · Stroke 128 · Retail 115<br/>[Xem các repo →](https://github.com/giakhanh22102004abcd-cmyk?tab=repositories) |
+
+---
 
 <div align="center">
+
+## Cảm ơn anh/chị đã ghé
+
+Em rất mong được trò chuyện cùng anh/chị về vị trí **AI Engineer Intern**.<br/>
+Anh/chị cứ gửi email, em sẽ phản hồi sớm kèm CV một trang và các khung giờ phỏng vấn ạ.
 
 <a href="mailto:giakhanh22102004abcd@gmail.com"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
 <a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
 <a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
 
-</div>
+**giakhanh22102004abcd@gmail.com** · [Facebook](https://www.facebook.com/khanh.danggia.524) · TikTok @giakhanhh2210 · Đà Nẵng
 
-**[giakhanh22102004abcd@gmail.com](mailto:giakhanh22102004abcd@gmail.com)** · [Notion case studies](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) · [Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf) · [Facebook](https://www.facebook.com/khanh.danggia.524) · Da Nang, Vietnam
+</div>

@@ -25,7 +25,7 @@ I lead AI teams from idea to working product. I split the work and track progres
 |---|---|---|
 | **GitHub** (this page) | Source code, tests and READMEs you can run and check | Projects below |
 | **Notion** | Full case study for each project: problem, approach, results, limits, my role | [Open Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) |
-| **Portfolio PDF** | 16-page presentation of projects, leadership and journey | [Download PDF](Dang-Gia-Khanh-Portfolio.pdf) |
+| **Portfolio PDF** | 17-page presentation of projects, leadership and journey | [Download PDF](Dang-Gia-Khanh-Portfolio.pdf) |
 | **CV** | One-page CV for applications | Sent by [email](mailto:giakhanh22102004abcd@gmail.com) on request |
 
 <p align="center"><img src="assets/stats.svg" width="100%" alt="At a glance: key numbers" /></p>

@@ -32,17 +32,20 @@ Em thích những bài toán có người dùng thật: chị Nhân sự cần b
 **Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến). AI VIETNAM AIO-2026: 920/1000 và 1000/1000.<br/>
 **Đang làm:** bộ phận AI tại B Productions, làm video quảng cáo cho khách hàng mỗi tuần.
 
-| Kỹ năng | |
-|---|---|
-| **Ngôn ngữ** | Python (chính), JavaScript, Java, SQL |
-| **Học máy** | LightGBM, SVM, Random Forest, PCA, t-SNE, Optuna |
-| **Thị giác và âm thanh** | CNN, ViT, EfficientNet, YOLO11, Log-Mel |
-| **LLM và AI tạo sinh** | Claude API, Gemini, Veo, prompt engineering |
-| **Đánh giá mô hình** | AUC-PR, Macro-F1, MAE, R², rolling backtest, SHAP |
-| **Kỹ thuật phần mềm** | pytest, Docker, Flask, Streamlit, PostgreSQL, Apps Script |
-| **Dẫn dắt** | Chia việc, theo dõi tiến độ, đào tạo mentor, thuyết trình |
+### Kỹ năng
 
-**Người từng làm việc cùng em nói gì:** trong bài đăng công khai tháng 7/2025, đội VIBE (THPT Đakrông, Quảng Trị) kể rằng khi làm việc em *"cực kỳ nghiêm túc, kỹ càng và chuẩn chỉnh"*.
+| Mảng | Công cụ | Đã dùng trong dự án |
+|---|---|---|
+| **Ngôn ngữ** | Python (chính), JavaScript, Java, SQL | Toàn bộ 9 dự án; SQL đối chiếu số liệu dự báo doanh thu |
+| **Học máy** | LightGBM, SVM, Random Forest, PCA, t-SNE, Optuna | Dự báo doanh thu, rủi ro đột quỵ, phân loại lá sầu riêng |
+| **Thị giác và âm thanh** | CNN, ViT, EfficientNet, YOLO11, Log-Mel | YOLO11 phát hiện người, phân loại âm thanh tổ ong |
+| **LLM và AI tạo sinh** | Claude API, Gemini, Veo, prompt engineering | AttendSift AI, AI-bproduction, trợ lý của Stroke Risk Explainer |
+| **Đánh giá mô hình** | AUC-PR, Macro-F1, MAE, R², rolling backtest, SHAP | Chọn thước đo cho dữ liệu lệch, kiểm định theo thời gian |
+| **Kỹ thuật phần mềm** | pytest, Docker, Flask, Streamlit, PostgreSQL, Apps Script | 1.390 bài kiểm thử, TTS Manager, Khánh AI Notebook |
+| **Dẫn dắt** | Chia việc, theo dõi tiến độ, đào tạo mentor, thuyết trình | Trưởng nhóm 9 dự án, Trưởng ban Mentor AI & Robotics 2025 |
+
+> **Người từng làm việc cùng em nói gì:** *"Khi làm việc thì cực kỳ nghiêm túc, kỹ càng và chuẩn chỉnh."*<br/>
+> Đội VIBE · THPT Đakrông, Quảng Trị · bài đăng công khai, 7/2025
 
 ---
 

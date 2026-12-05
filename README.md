@@ -25,6 +25,8 @@ Bachelor of Artificial Intelligence, FPT University Da Nang (expected 2027)
 
 ---
 
+I have followed generative AI since its early days, trying and learning many kinds of it: language models, image generation, video generation and voice. I test each new tool, then bring what actually works into my projects and my weekly ad-video work.
+
 ## The story in five chapters
 
 ### 1 · The spreadsheet nobody could read

@@ -32,6 +32,12 @@ Em thích những bài toán có người dùng thật: chị Nhân sự cần b
 **Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến). AI VIETNAM AIO-2026: 920/1000 và 1000/1000.<br/>
 **Đang làm:** bộ phận AI tại B Productions, làm video quảng cáo cho khách hàng mỗi tuần.
 
+### Tinh thần của em: chịu khó học, học xong là đem ra dùng
+
+| **55 khóa** | **1000 / 1000** | **6 / 6 mảng** | **Mỗi tuần** |
+|:---:|:---:|:---:|:---:|
+| Tự học thêm ngoài giờ trên lớp, từ năm nhất đến năm cuối | Điểm AI VIETNAM AIO-2026; em học đến khi hiểu, không dừng ở mức qua môn | Mỗi mảng em học đều đã đem vào ít nhất một dự án thật | Em thử công cụ AI mới và dùng ngay trong công việc làm video cho khách |
+
 ### Kỹ năng
 
 | Mảng | Công cụ | Đã dùng trong dự án |

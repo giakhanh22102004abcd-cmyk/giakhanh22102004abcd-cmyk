@@ -4,7 +4,7 @@
 
 # ĐẶNG GIA KHÁNH
 
-**AI Engineer Intern · Team lead of 8 AI projects**<br/>
+**AI Engineer Intern · Team lead of 9 AI projects and business tools**<br/>
 Bachelor of Artificial Intelligence, FPT University Da Nang (expected 2027)
 
 [![Email](https://img.shields.io/badge/Email-giakhanh22102004abcd%40gmail.com-6B4423?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giakhanh22102004abcd@gmail.com)
@@ -34,13 +34,26 @@ khanh = {
 }
 ```
 
+## Business problems I solved
+
+Tools my teams built for real departments, replacing manual work.
+
+| Department | Problem | Solution | Result | Project |
+|---|---|---|---|---|
+| HR | Attendance compiled by hand from thousands of Chatwork messages | LLM extraction by schema, rule checks, human review | Excel export, **542** tests | [AttendSift AI](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
+| HR | Intern tracking in a long Google Sheet: who ends soon, sessions left, missing school or major | App with two-way Google Sheet sync, 88-session engine, reminders | Ending-soon list, missing-data list, 12-week staffing forecast | [TTS Manager](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
+| Production | Scattered client briefs, AI video drifting from the real product | Intake web (60 questions, 3 languages), Gemini + Veo pipeline | 32 prompt checks before paid calls | [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
+| Sales | Daily revenue and COGS forecast for 548 days | LightGBM + seasonal ensemble, time-based validation | **+17.7%** revenue accuracy | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
+
+<img src="assets/photos/hr-dashboard.jpg" width="100%" alt="TTS Manager dashboard" /><br/><sub>TTS Manager dashboard with sample data (no company data)</sub>
+
 ## Where to find what
 
 | | What it is for | Open |
 |---|---|---|
 | **GitHub** (this page) | Source code, tests and READMEs you can run | Projects below |
 | **Notion** | Full case study per project: problem, pipeline, results, limits, my role | [Open Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) |
-| **Portfolio PDF** | 16-page presentation of projects, awards and leadership | [Download](Dang-Gia-Khanh-Portfolio.pdf) |
+| **Portfolio PDF** | 22-page presentation of projects, awards and leadership | [Download](Dang-Gia-Khanh-Portfolio.pdf) |
 | **CV** | One-page CV for applications | Sent by [email](mailto:giakhanh22102004abcd@gmail.com) on request |
 
 ## Projects
@@ -57,6 +70,7 @@ I was team lead on every project: planning and tracking the work, choosing the a
 | 06 | **Khánh AI Notebook** | Search lecture PDFs with own BM25, keeps original structure | **95.6%** test coverage, ~4 ms search | [repo](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) |
 | 07 | **AI-bproduction** | Client brief to AI ad video on Vertex AI (Gemini, Veo) | 32 prompt checks before paid calls | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
 | 08 | **AttendSift AI** | LLM extraction of attendance from chat, rule checks, human review | **542** tests passing | [repo](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
+| 09 | **TTS Manager** | Intern management for HR, two-way Google Sheet sync (Apps Script, Go) | 88-session engine, 12-week forecast | [repo](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
 
 <table>
 <tr>
@@ -75,29 +89,55 @@ I was team lead on every project: planning and tracking the work, choosing the a
 | 4. Validate carefully | Prevent leakage, validate over time, write tests | Rolling backtesting, 95.6% coverage for Notebook |
 | 5. Explain and state limits | Show why the model predicts what it does and where it fails | SHAP, a limitations section in every project |
 
-## Awards and certificates
+## Leadership
+
+**Head of Mentors, FPTU AI & Robotics Challenge 2025 (FPT University Da Nang)**
+- Trained the campus mentors, who then coached high-school teams in the Generative AI round
+- Organizing committee (certified) and referee in the Robotics round; mechanical speaker and repair support at the FARC bootcamp
+- Team I led: **Rising Potential Award**; team I guided: **Third Prize**, AI Programming Round; finalists at the national final across 5 campuses
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="assets/photos/icjs-hackathon.jpg" height="200" alt="ICJS Hackathon" /><br/><b>Second Prize</b><br/><sub>ICJS Hackathon</sub></td>
-<td align="center" width="33%"><img src="assets/photos/ai-programming-award.jpg" height="200" alt="AI Programming award" /><br/><b>Top 1 / 5 campuses</b><br/><sub>FPTU AI & Robotics Challenge 2025</sub></td>
-<td align="center" width="33%"><img src="assets/photos/aio-certificate.jpg" height="200" alt="AIO-2026" /><br/><b>AIO-2026</b><br/><sub>Module 1 920/1000 · Module 2 1000/1000</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/photos/robotics-certificate.jpg" height="170" alt="Organizer certificate" /><br/><sub>Organizer certificate, Robotics Challenge 2025</sub></td>
-<td align="center"><img src="assets/photos/robotics-regional.jpg" height="170" alt="Regional round" /><br/><sub>Regional Robotics Round, 07/2025</sub></td>
-<td align="center"><img src="assets/photos/openday-team.jpg" height="170" alt="Open Day" /><br/><sub>Open Day First Prize, 2023 and 2024</sub></td>
+<td width="25%"><img src="assets/photos/btc-certificate.jpg" width="100%" alt="Organizer certificate" /></td>
+<td width="25%"><img src="assets/photos/referee.jpg" width="100%" alt="Referee" /></td>
+<td width="25%"><img src="assets/photos/third-prize-story.jpg" width="100%" alt="Third prize" /></td>
+<td width="25%"><img src="assets/photos/arena.jpg" width="100%" alt="Arena" /></td>
 </tr>
 </table>
 
-Also: AIT Awards AI Competition (10/2025) · AI Olympiad qualifying round, FPTU Da Nang · Leadership Training 2025.
+**Student Ambassador and admissions**
+- Next Leader 2025: ambassador and bus lead, led Gia Hoi High School to **First Prize**
+- Open Day First Prize, 2023 and 2024 · FPT Quy Nhon ambassador 2022–2023
+- Organizing collaborator, FPTU Gen AI Day 2025 · exam proctor, IQ-GMAT math contest
+- Science fair support, Le Khiet High School for the Gifted: **First Prize** at school level 2026–2027, selected for the provincial round
 
-## Leadership
+<table>
+<tr>
+<td width="50%"><img src="assets/photos/nextleader-crowd.jpg" width="100%" alt="Next Leader" /></td>
+<td width="50%"><img src="assets/photos/giahoi-first.jpg" width="100%" alt="Gia Hoi First Prize" /></td>
+</tr>
+</table>
 
-- **Head of Mentors, FPTU AI & Robotics Challenge 2025:** my team ranked first of 5 campuses in the AI round; taught Generative AI and prompt engineering.
-- **Science fair support, Le Khiet High School for the Gifted (Quang Ngai):** First Prize at school level 2026–2027, selected for the provincial round.
-- **FPT Student Ambassador, 2022–2025:** led teams to first prize at Open Day 2023 and 2024.
-- **B Productions:** produce AI video ads for clients every week with the pipeline from AI-bproduction.
+## Certificates
+
+**55 Coursera courses** across 12 programs, plus:
+
+| Program | Provider | Courses | Completed |
+|---|---|---|---|
+| Big Data Specialization | UC San Diego | 6 | 11/2025 |
+| Mathematics for Machine Learning | Imperial College London | 3 | 10/2024 |
+| IBM Full Stack Software Developer | IBM | 12 | 06/2025 |
+| AI Foundations for Everyone | IBM | 4 | 05/2024 |
+| AI For Everyone | DeepLearning.AI | 1 | 07/2025 |
+| XGBoost + Keras Tuner guided projects | Coursera | 2 | 10/2025 |
+| Ethics in the Age of AI | LearnQuest | 4 | 11/2024 |
+| CertNexus Certified Ethical Emerging Technologist | CertNexus | 6 | 11/2024 |
+| Software Development Lifecycle | University of Minnesota | 4 | 03/2025 |
+| Dynamic Public Speaking | University of Washington | 4 | 04/2023 |
+| Academic Skills for University Success | University of Sydney | 5 | 01/2024 |
+| Academic English | Tsinghua University | 4 | 04/2023 |
+
+Also: AIO-2026 (920/1000, 1000/1000) · Second Prize, ICJS Hackathon · AIT Awards AI Competition 10/2025 · Leadership Training 2025.
 
 ## Contact
 

@@ -7,9 +7,9 @@
 **AI Engineer Intern · I turn messy, manual work into AI tools people actually use**<br/>
 Bachelor of Artificial Intelligence, FPT University Da Nang (expected 2027)
 
-[![Email](https://img.shields.io/badge/Email-giakhanh22102004abcd%40gmail.com-6B4423?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giakhanh22102004abcd@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-PDF-4A2E1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Dang-Gia-Khanh-Portfolio.pdf)
-[![Notion](https://img.shields.io/badge/Case_studies-Notion-4A2E1C?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4)
+<a href="mailto:giakhanh22102004abcd@gmail.com"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
+<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
+<a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
 
 </div>
 
@@ -82,6 +82,10 @@ The team I led won the **Rising Potential Award** and ranked first of 5 campuses
 | Why validate a forecast over time instead of a random split? | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main): rolling backtest, +17.7% |
 
 I can run a live demo of any project you pick.
+
+<div align="center">
+<a href="mailto:giakhanh22102004abcd@gmail.com?subject=Demo%20request"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
+</div>
 
 ---
 
@@ -166,5 +170,13 @@ Also: AIO-2026 (920/1000, 1000/1000) · Second Prize, ICJS Hackathon · AIT Awar
 ## Let's talk
 
 Open to **AI Engineer Intern** roles. Send one email; I reply with a one-page CV and my available times, and in the interview I demo whichever project you choose.
+
+<div align="center">
+
+<a href="mailto:giakhanh22102004abcd@gmail.com"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
+<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
+<a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
+
+</div>
 
 **[giakhanh22102004abcd@gmail.com](mailto:giakhanh22102004abcd@gmail.com)** · [Notion case studies](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) · [Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf) · [Facebook](https://www.facebook.com/khanh.danggia.524) · Da Nang, Vietnam

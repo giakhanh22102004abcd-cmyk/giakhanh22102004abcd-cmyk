@@ -50,26 +50,26 @@ Anh/chị bấm vào thẻ hoặc tên có mũi tên → để mở phần chi t
 
 **CÁCH EM LÀM VIỆC**
 
-Trưởng nhóm cả 9 dự án: chia việc, theo dõi tiến độ, chọn hướng và so sánh mô hình bằng số liệu.
+Em làm trưởng nhóm trong cả 9 dự án: chia việc cho từng bạn, theo dõi tiến độ, và chọn cách làm tốt nhất dựa trên kết quả đo được.
 
-Dùng công cụ AI hỗ trợ viết code, rồi tự kiểm tra kết quả, viết báo cáo và thuyết trình.
+Em dùng AI để hỗ trợ viết code, sau đó tự chạy lại và kiểm tra từng kết quả, rồi viết báo cáo và trình bày cho mọi người.
 
-Đi cùng AI tạo sinh từ những ngày đầu; hiện là **Lead Bộ phận AI tại B Productions**, dẫn dắt việc làm video quảng cáo AI cho khách mỗi tuần.
+Em theo AI tạo sinh từ những ngày đầu. Hiện em là **Lead Bộ phận AI tại B Productions**, mỗi tuần dẫn dắt việc làm video quảng cáo bằng AI cho khách hàng.
 
 </td>
 <td width="50%" valign="top">
 
-**KỸ NĂNG**
+**EM LÀM ĐƯỢC GÌ**
 
-**Ngôn ngữ** · Python (chính), JavaScript, Java, SQL
+**Lập trình:** Python là chính, thêm JavaScript, Java và SQL.
 
-**Học máy** · LightGBM, SVM, Random Forest, PCA, Optuna
+**Dự đoán từ dữ liệu:** dự báo doanh thu, đánh giá rủi ro bệnh (LightGBM, Random Forest).
 
-**Thị giác, âm thanh** · CNN, ViT, EfficientNet, YOLO11
+**Xử lý ảnh và âm thanh:** nhận diện người trong ảnh, phân loại âm thanh (YOLO11, CNN, ViT).
 
-**AI tạo sinh** · Claude API, Gemini, Veo
+**AI tạo sinh:** đọc tin nhắn, viết nội dung, tạo video (Claude, Gemini, Veo).
 
-**Phần mềm** · pytest, Docker, Flask, PostgreSQL
+**Làm phần mềm chạy ổn định:** kiểm thử tự động, làm web (pytest, Flask, Docker).
 
 </td>
 </tr>

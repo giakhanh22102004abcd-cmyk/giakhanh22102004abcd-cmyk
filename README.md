@@ -71,17 +71,17 @@ The team I led won the **Rising Potential Award** and ranked first of 5 campuses
 
 ---
 
-## Ask me about these in the interview
+## Stories I'd be glad to walk you through
 
-| Question | Where the answer is |
+| Topic | Where to read more |
 |---|---|
-| Why did LightGBM on CNN features beat a fine-tuned ViT on bee sounds? | Chapter 3 · Beehive project |
-| How do you stop an LLM from inventing attendance records? | Chapter 2 · AttendSift AI |
-| How do you catch a bad AI video prompt *before* paying for the generation? | [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction): 32 checks run before any paid call |
-| How do you find 80% of stroke cases when only 4.87% of the data is positive? | [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer): AUC-PR, recall, SHAP |
-| Why validate a forecast over time instead of a random split? | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main): rolling backtest, +17.7% |
+| Why LightGBM on CNN features beat a fine-tuned ViT on bee sounds | Chapter 3 · Beehive project |
+| How to keep an LLM from inventing attendance records | Chapter 2 · AttendSift AI |
+| How to catch a bad AI video prompt *before* paying for the generation | [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction): 32 checks run before any paid call |
+| Finding 80% of stroke cases when only 4.87% of the data is positive | [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer): AUC-PR, recall, SHAP |
+| Why a forecast should be validated over time, not with a random split | [Retail Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main): rolling backtest, +17.7% |
 
-I can run a live demo of any project you pick.
+I would be happy to run a live demo of any project you would like to see.
 
 <div align="center">
 <a href="mailto:giakhanh22102004abcd@gmail.com?subject=Demo%20request"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
@@ -95,8 +95,8 @@ I was team lead on every one: planning and tracking the work, choosing the appro
 
 | # | Project | Problem it answers | Key result | Code |
 |---|---|---|---|---|
-| 01 | **Stroke Risk Explainer** | Who is at risk, when only 4.87% of patients are positive? | ROC-AUC **0.833**, recall **80%** | [repo](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) |
-| 02 | **Beehive Audio Classification** | What state is a hive in, from sound alone? | Macro-F1 **0.8052** | soon |
+| 01 | **Stroke Risk Explainer** | Stroke risk when only 4.87% of patients are positive | ROC-AUC **0.833**, recall **80%** | [repo](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) |
+| 02 | **Beehive Audio Classification** | Hive state from sound alone | Macro-F1 **0.8052** | soon |
 | 03 | **Retail Revenue Forecasting** | Daily revenue and cost of goods for 548 days | **+17.7%** revenue, R² **0.787** | [repo](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
 | 04 | **Durian Leaf Disease** | 6 classes, ~2,559 images, no deep learning | F1 **0.82** | soon |
 | 05 | **YOLO11 Human & Head Detection** | Detect people and estimate near / medium / far | Pipeline used as Computer Vision course material | soon |
@@ -167,9 +167,9 @@ Also: AIO-2026 (920/1000, 1000/1000) · Second Prize, ICJS Hackathon · AIT Awar
 
 ---
 
-## Let's talk
+## Thank you for reading
 
-Open to **AI Engineer Intern** roles. Send one email; I reply with a one-page CV and my available times, and in the interview I demo whichever project you choose.
+I am looking for an **AI Engineer Intern** role and would love to hear from you. Just drop me an email, and I will reply with a one-page CV and my available times. In the interview, I am glad to demo whichever project you choose.
 
 <div align="center">
 

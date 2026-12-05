@@ -34,7 +34,7 @@ Từ những ngày đầu AI tạo sinh xuất hiện, em đã tham gia và họ
 Em thích những bài toán có người dùng thật: chị Nhân sự cần biết ai sắp hết thực tập, phòng kế toán cần tổng hợp chấm công, khách hàng cần video đúng sản phẩm. Em rất mong có cơ hội làm **AI Engineer Intern**, để được học cách làm những việc này ở quy mô doanh nghiệp.
 
 **Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến). AI VIETNAM AIO-2026: 920/1000 và 1000/1000.<br/>
-**Đang làm:** bộ phận AI tại B Productions, làm video quảng cáo cho khách hàng mỗi tuần.
+**Đang làm:** Lead bộ phận AI tại B Productions, dẫn dắt việc làm video quảng cáo AI cho khách hàng mỗi tuần.
 
 ### Tinh thần của em: chịu khó học, học xong là đem ra dùng
 

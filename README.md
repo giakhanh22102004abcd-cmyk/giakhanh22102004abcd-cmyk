@@ -205,7 +205,7 @@ Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, A
 
 ---
 
-## 06 · Portfolio · Ba nơi xem chi tiết công việc của em
+### Ba nơi xem chi tiết công việc của em
 
 Anh/chị tiện đọc ở đâu thì mở ở đó, nội dung ở cả ba nơi đều thống nhất với nhau.
 
@@ -219,9 +219,11 @@ Anh/chị tiện đọc ở đâu thì mở ở đó, nội dung ở cả ba nơ
 
 ---
 
+<img src="assets/ui/b06.jpg" width="100%" alt="Vì sao nên chọn em" />
+
 <div align="center">
 
-## Cảm ơn anh/chị đã ghé
+### Cảm ơn anh/chị đã ghé
 
 Em rất mong được trò chuyện cùng anh/chị về vị trí **AI Engineer Intern**.<br/>
 Anh/chị cứ gửi email, em sẽ phản hồi sớm kèm CV một trang và các khung giờ phỏng vấn ạ.

@@ -11,15 +11,19 @@ Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵ
 <a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
 <a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
 
-| **9** | **4** | **55** | **1.390** |
-|:---:|:---:|:---:|:---:|
-| dự án, vai trò trưởng nhóm | bài toán doanh nghiệp | khóa học Coursera | bài kiểm thử tự động |
+<table>
+<tr>
+<td width="33%"><img src="assets/ui/s-3.jpg" width="100%" alt="3 sản phẩm có người dùng" /></td>
+<td width="33%"><img src="assets/ui/s-top.jpg" width="100%" alt="Top 1/5 cơ sở" /></td>
+<td width="33%"><img src="assets/ui/s-1390.jpg" width="100%" alt="1.390 bài kiểm thử" /></td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-## 01 · Em là ai
+<img src="assets/ui/b01.jpg" width="100%" alt="01 · Em là ai" />
 
 > *Em chưa phải người giỏi chuyên môn nhất nhóm, nhưng em là người giữ cho cả nhóm cùng về đích.*
 
@@ -36,9 +40,14 @@ Em thích những bài toán có người dùng thật: chị Nhân sự cần b
 
 Kiến thức chuyên môn của em vẫn đang được bồi đắp từng ngày, nhưng em vững ở những mặt còn lại: dẫn nhóm, giao tiếp, tự học và làm ra sản phẩm có người dùng thật.
 
-| **55 khóa** | **1000 / 1000** | **6 / 6 mảng** | **Mỗi tuần** |
-|:---:|:---:|:---:|:---:|
-| Tự học thêm ngoài giờ trên lớp, từ năm nhất đến năm cuối | Điểm AI VIETNAM AIO-2026; em học đến khi hiểu, không dừng ở mức qua môn | Mỗi mảng em học đều đã đem vào ít nhất một dự án thật | Em thử công cụ AI mới và dùng ngay trong công việc làm video cho khách |
+<table>
+<tr>
+<td width="25%"><img src="assets/ui/s-55.jpg" width="100%" alt="55 khóa tự học" /></td>
+<td width="25%"><img src="assets/ui/s-1000.jpg" width="100%" alt="1000/1000 điểm AIO" /></td>
+<td width="25%"><img src="assets/ui/s-66.jpg" width="100%" alt="6/6 mảng đã dùng" /></td>
+<td width="25%"><img src="assets/ui/s-week.jpg" width="100%" alt="Mỗi tuần thử công cụ mới" /></td>
+</tr>
+</table>
 
 ### Kỹ năng
 
@@ -57,7 +66,7 @@ Kiến thức chuyên môn của em vẫn đang được bồi đắp từng ng�
 
 ---
 
-## 02 · Bài toán doanh nghiệp
+<img src="assets/ui/b02.jpg" width="100%" alt="02 · Bài toán doanh nghiệp" />
 
 **Bốn việc đang làm tay, em dẫn nhóm làm công cụ thay.** Mỗi dòng là một bộ phận thật, một vấn đề thật và kết quả em đo được.
 
@@ -73,7 +82,7 @@ Kiến thức chuyên môn của em vẫn đang được bồi đắp từng ng�
 
 ---
 
-## 03 · Dự án AI · Chín dự án, một vai trò: trưởng nhóm
+<img src="assets/ui/b03.jpg" width="100%" alt="03 · Dự án AI" />
 
 Mỗi dự án có trang chi tiết trên [Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4): bài toán, cơ sở học thuật, cách làm, kết quả và giới hạn.
 
@@ -106,7 +115,7 @@ Nếu anh/chị muốn xem dự án chạy thật, em rất sẵn lòng demo tr�
 
 ---
 
-## 04 · Dẫn dắt · FPTU AI & Robotics Challenge 2025
+<img src="assets/ui/b04.jpg" width="100%" alt="04 · Dẫn dắt" />
 
 Trưởng ban Mentor · Đại học FPT Đà Nẵng: đào tạo mentor, điều phối, trọng tài và hỗ trợ kỹ thuật.
 
@@ -150,7 +159,7 @@ Trưởng ban Mentor · Đại học FPT Đà Nẵng: đào tạo mentor, điề
 
 ---
 
-## 05 · Chứng chỉ · 55 khóa học trên Coursera
+<img src="assets/ui/b05.jpg" width="100%" alt="05 · Chứng chỉ" />
 
 Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, AI có trách nhiệm. Mỗi chứng chỉ đều có mã xác minh công khai của Coursera.
 

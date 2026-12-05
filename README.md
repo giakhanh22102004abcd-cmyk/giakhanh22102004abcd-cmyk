@@ -36,11 +36,13 @@ I led the team that built **TTS Manager**. It syncs both ways with her Sheet, co
 <img src="assets/photos/hr-dashboard.jpg" width="100%" alt="TTS Manager dashboard" /><br/>
 <sub>Dashboard with sample data, no company data · [Source code](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-)</sub>
 
-### 2 · Thousands of chat messages, one attendance sheet
+### 2 · Hundreds of chat messages a day, one monthly timesheet
 
-Attendance lived inside Chatwork messages, and someone compiled it by hand. An LLM could read the messages, but an LLM can also invent a check-in that never happened.
+Every day, many people post check-ins, leave notices, late arrivals and overtime in Chatwork. Nobody can keep track of all of it by hand, so the monthly timesheet used to take days to compile, and it was hard to say why someone's hours went up or down.
 
-So **AttendSift AI** does not trust the model blindly: the LLM extracts data into a fixed schema, rules check every record, and unclear cases go to a person instead of being guessed. The output is a 5-sheet Excel file, backed by **542 automated tests**.
+**AttendSift AI** gathers every message from the first to the last day of the month and turns it into one clear picture: hours worked, overtime, leave that is deducted, extra hours that are added, for both collaborators and official staff. Every added or deducted hour comes with its reason and a link back to the original message, so payroll can check it in seconds.
+
+An LLM reads the messages, but it never has the last word: rules check every record, and unclear cases go to a person instead of being guessed. The output is a 5-sheet Excel file, backed by **542 automated tests**.
 [Source code](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI)
 
 ### 3 · When the biggest model lost
@@ -62,10 +64,10 @@ The team I led won the **Rising Potential Award** and ranked first of 5 campuses
 
 <table>
 <tr>
-<td width="25%"><img src="assets/photos/btc-certificate.jpg" width="100%" alt="Organizer certificate" /></td>
-<td width="25%"><img src="assets/photos/referee.jpg" width="100%" alt="Referee" /></td>
-<td width="25%"><img src="assets/photos/third-prize-story.jpg" width="100%" alt="Third prize" /></td>
-<td width="25%"><img src="assets/photos/arena.jpg" width="100%" alt="Arena" /></td>
+<td width="25%"><img src="assets/photos/c/btc-certificate.jpg" width="100%" alt="Organizer certificate" /></td>
+<td width="25%"><img src="assets/photos/c/referee.jpg" width="100%" alt="Referee" /></td>
+<td width="25%"><img src="assets/photos/c/third-prize-story.jpg" width="100%" alt="Third prize" /></td>
+<td width="25%"><img src="assets/photos/c/arena.jpg" width="100%" alt="Arena" /></td>
 </tr>
 </table>
 
@@ -102,13 +104,13 @@ I was team lead on every one: planning and tracking the work, choosing the appro
 | 05 | **YOLO11 Human & Head Detection** | Detect people and estimate near / medium / far | Pipeline used as Computer Vision course material | soon |
 | 06 | **Khánh AI Notebook** | Search lecture PDFs without losing their structure | **95.6%** test coverage, ~4 ms search | [repo](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) |
 | 07 | **AI-bproduction** | Client brief to AI ad video that stays true to the real product | 32 prompt checks before paid calls | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |
-| 08 | **AttendSift AI** | Attendance from thousands of chat messages | **542** tests passing | [repo](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
+| 08 | **AttendSift AI** | Monthly timesheet, overtime and leave from daily chat messages | **542** tests passing | [repo](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) |
 | 09 | **TTS Manager** | Intern tracking for HR from a Google Sheet | 88-session engine, 12-week forecast | [repo](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) |
 
 <table>
 <tr>
-<td width="50%"><img src="assets/photos/yolo-output.jpg" width="100%" alt="YOLO11 output" /><br/><sub>Real YOLO11 output: person boxes with confidence</sub></td>
-<td width="50%"><img src="assets/photos/retail-forecast-chart.jpg" width="100%" alt="Retail forecast" /><br/><sub>Real forecast for the first 23 days of 2023</sub></td>
+<td width="50%"><img src="assets/photos/c/yolo-output.jpg" width="100%" alt="YOLO11 output" /><br/><sub>Real YOLO11 output: person boxes with confidence</sub></td>
+<td width="50%"><img src="assets/photos/c/retail-forecast-chart.jpg" width="100%" alt="Retail forecast" /><br/><sub>Real forecast for the first 23 days of 2023</sub></td>
 </tr>
 </table>
 
@@ -120,7 +122,7 @@ I was team lead on every one: planning and tracking the work, choosing the appro
 |---|---|---|
 | Math for ML | Mathematics for Machine Learning · Imperial College London | PCA for durian leaves, model comparison for beehive audio |
 | Machine learning | Machine Learning With Big Data · UC San Diego; AI VIETNAM AIO-2026 (1000/1000) | LightGBM for retail, stroke and beehive |
-| Big data | Big Data Specialization, 6 courses · UC San Diego | Thousands of chat messages in AttendSift AI |
+| Big data | Big Data Specialization, 6 courses · UC San Diego | A full month of chat messages in AttendSift AI |
 | Generative AI | AI Foundations · IBM; AI For Everyone · DeepLearning.AI | LLM extraction, Gemini + Veo video pipeline |
 | Responsible AI | Ethics in the Age of AI · LearnQuest; CertNexus Ethical Emerging Technologist | SHAP explanations, human review of unclear cases |
 | Software engineering | IBM Full Stack Developer, 12 courses; SDLC · University of Minnesota | 542 tests, TTS Manager in daily use |
@@ -158,8 +160,8 @@ Also: AIO-2026 (920/1000, 1000/1000) · Second Prize, ICJS Hackathon · AIT Awar
 
 <table>
 <tr>
-<td width="50%"><img src="assets/photos/nextleader-crowd.jpg" width="100%" alt="Next Leader" /></td>
-<td width="50%"><img src="assets/photos/giahoi-first.jpg" width="100%" alt="Gia Hoi First Prize" /></td>
+<td width="50%"><img src="assets/photos/c/nextleader-crowd.jpg" width="100%" alt="Next Leader" /></td>
+<td width="50%"><img src="assets/photos/c/giahoi-first.jpg" width="100%" alt="Gia Hoi First Prize" /></td>
 </tr>
 </table>
 

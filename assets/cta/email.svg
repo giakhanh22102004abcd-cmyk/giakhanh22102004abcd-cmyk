@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="324" height="88" viewBox="0 0 324 88" role="img" aria-label="Gửi email cho em">
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="88" viewBox="0 0 354 88" role="img" aria-label="Gửi email cho em">
 <title>Gửi email cho em</title>
 <defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="c"><rect x="12" y="12" width="300" height="64" rx="12"/></clipPath></defs>
+<clipPath id="c"><rect x="12" y="12" width="330" height="64" rx="12"/></clipPath></defs>
 <style>
 .ring{fill:none;stroke:#D4A57A;stroke-width:3;transform-origin:center;transform-box:fill-box;animation:p 2.2s ease-out infinite}
 @keyframes p{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.12,1.35)}}
-.s{animation:m 2.6s ease-in-out infinite}@keyframes m{0%{transform:translateX(-160px)}60%,100%{transform:translateX(340px)}}
+.s{animation:m 2.6s ease-in-out infinite}@keyframes m{0%{transform:translateX(-160px)}60%,100%{transform:translateX(370px)}}
 .a{animation:ar 1.2s ease-in-out infinite}@keyframes ar{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
 text{font-family:'Times New Roman',Times,serif;font-weight:700}
 </style>
-<rect class="ring" x="12" y="12" width="300" height="64" rx="12"/>
-<rect x="12" y="12" width="300" height="64" rx="12" fill="#D4A57A"/>
+<rect class="ring" x="12" y="12" width="330" height="64" rx="12"/>
+<rect x="12" y="12" width="330" height="64" rx="12" fill="#D4A57A"/>
 <g clip-path="url(#c)"><rect class="s" x="0" y="12" width="120" height="64" fill="url(#sh)" transform="skewX(-20)"/></g>
 <text x="40" y="52.0" font-size="23" fill="#2E1D12">Gửi email cho em</text>
-<text class="a" x="268" y="52.0" font-size="26" fill="#2E1D12">→</text>
+<text class="a" x="298" y="52.0" font-size="26" fill="#2E1D12">→</text>
 </svg>

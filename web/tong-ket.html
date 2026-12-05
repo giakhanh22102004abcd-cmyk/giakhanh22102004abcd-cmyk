@@ -29,10 +29,14 @@ h2{font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:10px 0 8px;max-width:
 .st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .st div{background:#5C3B26;border:1px solid #7a5a44;border-radius:8px;padding:12px 14px;font-size:16px;line-height:1.35}
 .st b{display:block;color:#D4A57A;font-size:14px;letter-spacing:.06em}
-.bt{display:flex;flex-wrap:wrap;gap:10px}
-.bt a,.bt button{font:inherit;font-size:17px;min-height:48px;padding:0 20px;border-radius:8px;display:inline-flex;align-items:center;text-decoration:none;border:1px solid #D9C9B8;color:#fff;background:transparent;cursor:pointer;transition:background .2s,transform .2s}
-.bt a:hover,.bt button:hover{background:#5C3B26;transform:translateY(-2px)}
-.bt .pri{background:#F3EBE2;color:#4A2E1C;border-color:#F3EBE2;font-weight:700}.bt .pri:hover{background:#fff}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.bt a{position:relative;overflow:hidden;font:inherit;font-size:20px;font-weight:700;min-height:58px;padding:0 26px;border-radius:10px;display:inline-flex;align-items:center;gap:12px;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .2s,box-shadow .2s}
+.bt a:hover{transform:translateY(-3px)}.bt a .ar{display:inline-block;animation:ar 1.2s ease-in-out infinite}@keyframes ar{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+.bt .pri{background:#D4A57A;color:#2E1D12;animation:glow 2.2s ease-out infinite}@keyframes glow{0%{box-shadow:0 0 0 0 rgba(212,165,122,.7)}100%{box-shadow:0 0 0 16px rgba(212,165,122,0)}}
+.bt .pri:after{content:"";position:absolute;top:0;bottom:0;width:80px;left:-120px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sh 2.6s ease-in-out infinite}@keyframes sh{0%{left:-120px}60%,100%{left:110%}}
+.bt a:not(.pri),.bt button{border-color:#E6D8C8;color:#fff;background:transparent;font-weight:400}.bt a:not(.pri),.bt button:hover{background:#5C3B26}
+@media (prefers-reduced-motion:reduce){.bt a,.bt a *,.bt a:after{animation:none!important}}
+.bt button{font:inherit;font-size:20px;min-height:58px;padding:0 26px;border-radius:10px;border:2px solid #E6D8C8;color:#fff;background:transparent;cursor:pointer}.bt a:not(.pri){border:2px solid #E6D8C8;color:#fff}
 @media(max-width:860px){.cards{grid-template-columns:1fr}.st{grid-template-columns:1fr}.cta{grid-template-columns:1fr}.cp{min-height:240px}.row{grid-template-columns:1fr}.row .b{border-left:0;border-top:1px dashed #E3D5C7}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.cd{opacity:1;transform:none}}
 </style></head><body>
@@ -58,7 +62,7 @@ h2{font-size:clamp(28px,3.4vw,44px);line-height:1.1;margin:10px 0 8px;max-width:
 <h2>Anh/chị chỉ cần gửi một email.</h2>
 <p class="lead">Em ứng tuyển <b>AI Engineer Intern</b>. Trong buổi phỏng vấn, anh/chị chọn bất kỳ dự án nào trên trang, em chạy demo và giải thích ngay.</p>
 <div class="st"><div><b>1 · ANH/CHỊ</b>Gửi email cho em</div><div><b>2 · EM</b>Gửi CV một trang và khung giờ trống</div><div><b>3 · PHỎNG VẤN</b>Demo trực tiếp dự án anh/chị chọn</div></div>
-<div class="bt"><a class="pri" href="mailto:giakhanh22102004abcd@gmail.com?subject=Trao%20%C4%91%E1%BB%95i%20v%E1%BB%8B%20tr%C3%AD%20AI%20Engineer%20Intern" target="_blank" rel="noopener">Gửi email cho em</a><button id="cp" type="button">Sao chép email</button><a href="https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk/blob/main/Dang-Gia-Khanh-Portfolio.pdf" target="_blank" rel="noopener">Tải Portfolio PDF</a><a href="https://github.com/giakhanh22102004abcd-cmyk" target="_blank" rel="noopener">GitHub</a></div>
+<div class="bt"><a class="pri" href="mailto:giakhanh22102004abcd@gmail.com?subject=Trao%20%C4%91%E1%BB%95i%20v%E1%BB%8B%20tr%C3%AD%20AI%20Engineer%20Intern" target="_blank" rel="noopener">Gửi email cho em <span class="ar">→</span></a><button id="cp" type="button">Sao chép email</button><a href="https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk/blob/main/Dang-Gia-Khanh-Portfolio.pdf" target="_blank" rel="noopener">Tải Portfolio PDF</a><a href="https://github.com/giakhanh22102004abcd-cmyk" target="_blank" rel="noopener">GitHub</a></div>
 <p style="font-size:15px;color:#D9C9B8">giakhanh22102004abcd@gmail.com</p>
 </div></section>
 <script>

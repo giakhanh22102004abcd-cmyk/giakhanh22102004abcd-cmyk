@@ -165,10 +165,10 @@ Imperial, UC San Diego, IBM, DeepLearning.AI: toán cho ML, dữ liệu lớn, A
 
 <table>
 <tr>
-<td width="25%"><img src="assets/certs/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /><br/><b>Big Data Specialization</b><br/><sub>UC San Diego · 11/2025 · 6 khóa</sub><br/><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM">Xác minh ↗</a></td>
-<td width="25%"><img src="assets/certs/BKLV4059JH0D.jpg" width="100%" alt="Mathematics for ML" /><br/><b>Mathematics for Machine Learning</b><br/><sub>Imperial College London · 10/2024 · 3 khóa</sub><br/><a href="https://coursera.org/verify/specialization/BKLV4059JH0D">Xác minh ↗</a></td>
-<td width="25%"><img src="assets/certs/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /><br/><b>AI Foundations for Everyone</b><br/><sub>IBM · 05/2024 · 4 khóa</sub><br/><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ">Xác minh ↗</a></td>
-<td width="25%"><img src="assets/certs/LZJ5QRYSZMTJ.jpg" width="100%" alt="CertNexus" /><br/><b>Certified Ethical Emerging Technologist</b><br/><sub>CertNexus · 11/2024 · 6 khóa</sub><br/><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ">Xác minh ↗</a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM"><img src="assets/certcard/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /></a><br/><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM"><b>Xác minh trên Coursera ↗</b></a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/BKLV4059JH0D"><img src="assets/certcard/BKLV4059JH0D.jpg" width="100%" alt="Math for ML" /></a><br/><a href="https://coursera.org/verify/specialization/BKLV4059JH0D"><b>Xác minh trên Coursera ↗</b></a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ"><img src="assets/certcard/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /></a><br/><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ"><b>Xác minh trên Coursera ↗</b></a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ"><img src="assets/certcard/LZJ5QRYSZMTJ.jpg" width="100%" alt="Ethical AI" /></a><br/><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ"><b>Xác minh trên Coursera ↗</b></a></td>
 </tr>
 </table>
 

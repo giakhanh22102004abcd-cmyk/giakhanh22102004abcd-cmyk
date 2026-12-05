@@ -13,11 +13,22 @@ I lead AI teams from idea to working product. I split the work and track progres
 
 **Looking for:** AI Engineer Intern
 
-[Email](mailto:giakhanh22102004abcd@gmail.com) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/khanh.danggia.524) &nbsp;·&nbsp; Da Nang, Vietnam
+**[Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf)** &nbsp;·&nbsp; **[Notion case studies](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4)** &nbsp;·&nbsp; [Email](mailto:giakhanh22102004abcd@gmail.com) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/khanh.danggia.524) &nbsp;·&nbsp; Da Nang, Vietnam
 
 </td>
 </tr>
 </table>
+
+## Where to find what
+
+| | What it is for | Open |
+|---|---|---|
+| **GitHub** (this page) | Source code, tests and READMEs you can run and check | Projects below |
+| **Notion** | Full case study for each project: problem, approach, results, limits, my role | [Open Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) |
+| **Portfolio PDF** | 16-page presentation of projects, leadership and journey | [Download PDF](Dang-Gia-Khanh-Portfolio.pdf) |
+| **CV** | One-page CV for applications | Sent by [email](mailto:giakhanh22102004abcd@gmail.com) on request |
+
+<p align="center"><img src="assets/stats.svg" width="100%" alt="At a glance: key numbers" /></p>
 
 ## Projects
 
@@ -29,9 +40,9 @@ I lead AI teams from idea to working product. I split the work and track progres
 Stroke-risk model with SHAP explanations and a Vietnamese LLM assistant. LightGBM tuned with Optuna, 80% recall at the screening threshold.
 </td>
 <td width="50%" valign="top">
-<img src="assets/card-02-beehive.png" width="100%" alt="Beehive Audio Classification" />
+<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/card-02-beehive.png" width="100%" alt="Beehive Audio Classification" /></a>
 <b>Beehive Audio Classification</b><br/>
-Log-Mel spectrograms, three approaches compared. Best: CNN features with LightGBM. <i>Code coming soon.</i>
+Log-Mel spectrograms, three approaches compared. Best: CNN features with LightGBM. <i>Case study on Notion, code coming soon.</i>
 </td>
 </tr>
 <tr>
@@ -41,16 +52,16 @@ Log-Mel spectrograms, three approaches compared. Best: CNN features with LightGB
 548-day daily forecast from 3,833 days of history. Leakage-free features, rolling backtesting, LightGBM and seasonal ensemble.
 </td>
 <td width="50%" valign="top">
-<img src="assets/card-04-durian.png" width="100%" alt="Durian Leaf Disease Classification" />
+<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/card-04-durian.png" width="100%" alt="Durian Leaf Disease Classification" /></a>
 <b>Durian Leaf Disease Classification</b><br/>
-6 classes, about 2,559 images. Texture and shape features, PCA, five classic models compared. <i>Code coming soon.</i>
+6 classes, about 2,559 images. Texture and shape features, PCA, five classic models compared. <i>Case study on Notion, code coming soon.</i>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/card-05-yolo.png" width="100%" alt="YOLO11 Human and Head Detection" />
+<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/card-05-yolo.png" width="100%" alt="YOLO11 Human and Head Detection" /></a>
 <b>YOLO11 Human and Head Detection</b><br/>
-Detects people and heads, then estimates near, medium or far distance. Used as course material for Computer Vision. <i>Code coming soon.</i>
+Detects people and heads, then estimates near, medium or far distance. Used as course material for Computer Vision. <i>Case study on Notion, code coming soon.</i>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/giakhanh22102004abcd-cmyk/aio-main-"><img src="assets/card-06-notebook.png" width="100%" alt="Khánh AI Notebook" /></a>
@@ -84,6 +95,11 @@ LLM extraction of attendance from chat messages, followed by rule-based checks a
 
 ## Skills
 
+<p align="center"><img src="assets/skills.svg" width="100%" alt="Skills map" /></p>
+
+<details><summary>Skills as text</summary>
+
+
 | Area | Tools and techniques |
 |---|---|
 | Machine learning | LightGBM, Gradient Boosted Trees, SVM, Random Forest, KNN, PCA, t-SNE |
@@ -92,6 +108,12 @@ LLM extraction of attendance from chat messages, followed by rule-based checks a
 | Time series | Rolling backtesting, ensemble, calibration, leakage control |
 | LLM and apps | Claude API, Vertex AI, Python, Streamlit, Flask, PyMuPDF, ChromaDB |
 | Evaluation | Precision, recall, F1, Macro-F1, MAE, R² |
+
+</details>
+
+## Journey
+
+<p align="center"><img src="assets/journey.svg" width="100%" alt="Journey timeline" /></p>
 
 ## Leadership
 
@@ -118,4 +140,13 @@ Guitar player at university events · Content creator on [TikTok](https://www.ti
 
 ## Contact
 
-Open to AI Engineer Intern roles. Reach me by [email](mailto:giakhanh22102004abcd@gmail.com) or [Facebook](https://www.facebook.com/khanh.danggia.524).
+Open to **AI Engineer Intern** roles. I usually reply within a day.
+
+| | |
+|---|---|
+| Email | [giakhanh22102004abcd@gmail.com](mailto:giakhanh22102004abcd@gmail.com) |
+| Notion portfolio | [notion.so/42dadf769ce081a686d3ee6a6cf07eb4](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) |
+| Portfolio PDF | [Dang-Gia-Khanh-Portfolio.pdf](Dang-Gia-Khanh-Portfolio.pdf) |
+| Facebook | [facebook.com/khanh.danggia.524](https://www.facebook.com/khanh.danggia.524) |
+| TikTok | [@giakhanhh2210](https://www.tiktok.com/@giakhanhh2210) |
+| Location | Da Nang, Vietnam |

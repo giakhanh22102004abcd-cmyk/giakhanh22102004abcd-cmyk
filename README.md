@@ -38,7 +38,7 @@ I led the team that built **TTS Manager**. It syncs both ways with her Sheet, co
 
 ### 2 · Hundreds of chat messages a day, one monthly timesheet
 
-Every day, many people post check-ins, leave notices, late arrivals and overtime in Chatwork. Nobody can keep track of all of it by hand, so the monthly timesheet used to take days to compile, and it was hard to say why someone's hours went up or down.
+Every day, many people post check-ins, leave notices, late arrivals and overtime in Chatwork. Nobody can keep track of all of it by hand, and at the end of the month it was hard to say exactly why someone's hours went up or down.
 
 **AttendSift AI** gathers every message from the first to the last day of the month and turns it into one clear picture: hours worked, overtime, leave that is deducted, extra hours that are added, for both collaborators and official staff. Every added or deducted hour comes with its reason and a link back to the original message, so payroll can check it in seconds.
 

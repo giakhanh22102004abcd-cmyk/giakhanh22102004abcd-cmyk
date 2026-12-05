@@ -1,73 +1,108 @@
-<img src="avatar.png" width="140" align="right" alt="Đặng Gia Khánh" />
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Đặng Gia Khánh, AI Engineer Intern and team lead" />
+</p>
 
-# Đặng Gia Khánh
+<table>
+<tr>
+<td width="170" valign="top"><img src="avatar.png" width="150" alt="Đặng Gia Khánh" /></td>
+<td valign="top">
 
-**AI Engineer Intern** · Machine Learning · Deep Learning · Computer Vision
+**AI student at FPT University Da Nang** (Bachelor of Artificial Intelligence, expected 2027).
 
-AI student at FPT University Da Nang (expected 2027). I lead AI teams from idea to working product: I split the work, choose the approach, compare models with real metrics, and use AI coding tools to build fast, then check the results with tests.
+I lead AI teams from idea to working product. I split the work and track progress, choose the approach, compare models with real metrics, build quickly with AI coding tools, and check the results with tests. I was team lead on all 8 projects below.
 
-Da Nang, Vietnam · [Email](mailto:giakhanh22102004abcd@gmail.com) · [Facebook](https://www.facebook.com/khanh.danggia.524)
+**Looking for:** AI Engineer Intern
 
-## Highlights
+[Email](mailto:giakhanh22102004abcd@gmail.com) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/khanh.danggia.524) &nbsp;·&nbsp; Da Nang, Vietnam
 
-- Team lead on 8 AI projects across images, audio, PDFs, time series and LLMs
-- Led the team that ranked first of 5 campuses at FPTU AI and Robotics Challenge 2025
-- Second Prize, ICJS Hackathon
+</td>
+</tr>
+</table>
 
 ## Projects
 
-I was team lead on every project below: planning and tracking the work, choosing the approach and comparing models, building with AI coding tools, and writing the reports and presentations.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer"><img src="assets/card-01-stroke.png" width="100%" alt="Stroke Risk Explainer" /></a>
+<b>Stroke Risk Explainer</b><br/>
+Stroke-risk model with SHAP explanations and a Vietnamese LLM assistant. LightGBM tuned with Optuna, 80% recall at the screening threshold.
+</td>
+<td width="50%" valign="top">
+<img src="assets/card-02-beehive.png" width="100%" alt="Beehive Audio Classification" />
+<b>Beehive Audio Classification</b><br/>
+Log-Mel spectrograms, three approaches compared. Best: CNN features with LightGBM. <i>Code coming soon.</i>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main"><img src="assets/card-03-retail.png" width="100%" alt="Retail Revenue Forecasting" /></a>
+<b>Retail Revenue Forecasting</b><br/>
+548-day daily forecast from 3,833 days of history. Leakage-free features, rolling backtesting, LightGBM and seasonal ensemble.
+</td>
+<td width="50%" valign="top">
+<img src="assets/card-04-durian.png" width="100%" alt="Durian Leaf Disease Classification" />
+<b>Durian Leaf Disease Classification</b><br/>
+6 classes, about 2,559 images. Texture and shape features, PCA, five classic models compared. <i>Code coming soon.</i>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/card-05-yolo.png" width="100%" alt="YOLO11 Human and Head Detection" />
+<b>YOLO11 Human and Head Detection</b><br/>
+Detects people and heads, then estimates near, medium or far distance. Used as course material for Computer Vision. <i>Code coming soon.</i>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/giakhanh22102004abcd-cmyk/aio-main-"><img src="assets/card-06-notebook.png" width="100%" alt="Khánh AI Notebook" /></a>
+<b>Khánh AI Notebook</b><br/>
+Search lecture PDFs by section or keyword and get the original text, figures and code back. Own BM25 search, cached queries in about 4 ms.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction"><img src="assets/card-07-bproduction.png" width="100%" alt="AI-bproduction" /></a>
+<b>AI-bproduction</b><br/>
+Turns a client brief into an AI ad video. Intake web app plus a video pipeline on Vertex AI, with prompt checks before paid model calls.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI"><img src="assets/card-08-attendsift.png" width="100%" alt="AttendSift AI" /></a>
+<b>AttendSift AI</b><br/>
+LLM extraction of attendance from chat messages, followed by rule-based checks and human review for unclear cases.
+</td>
+</tr>
+</table>
 
-### [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer)
-Estimates stroke risk from 10 health features and explains each prediction in Vietnamese.
-- LightGBM tuned with Optuna, explained with SHAP, LIME and Anchor
-- ROC-AUC 0.833 and 80% recall at the screening threshold
-- Streamlit app and a Claude-based assistant for what-if questions
+## How I lead an AI project
 
-### Beehive Audio Classification
-Classifies beehive state from sound and finds the most effective approach.
-- Audio converted to Log-Mel spectrograms
-- Compared end-to-end deep learning (ViT, EfficientNet, RegNet), hybrid and ensemble
-- Best: CNN features with LightGBM, Macro-F1 0.8052
-
-### [Retail Revenue Forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main)
-Forecasts daily revenue and COGS for 548 days from 3,833 days of history.
-- Only features known in advance: calendar, seasons, Tết, promotions
-- Rolling backtesting over time, LightGBM and seasonal ensemble with calibration
-- Ensemble improved revenue by 17.7% and COGS by 9.3%, revenue R² 0.787
-
-### Durian Leaf Disease Classification
-Classifies 6 classes of diseased and healthy leaves on about 2,559 images using classic ML.
-- Texture, shape and color features (LBP, GLCM, Haralick, HOG, ORB)
-- PCA keeping 90% variance, compared SVM, KNN, Random Forest and boosted trees
-- Best: Gradient Boosted Trees, F1 0.82, precision 0.83, recall 0.83
-
-### YOLO11 Human and Head Detection
-Detects people and heads, then estimates distance as near, medium or far.
-- Built and labeled a 2-class dataset, checked every bounding box
-- Trained YOLO11 and analyzed right and wrong predictions
-- Used as practice material for the Computer Vision course
-
-### [Khánh AI Notebook](https://github.com/giakhanh22102004abcd-cmyk/aio-main-)
-Searches lecture PDFs and keeps the original structure: headings, figures, code and notes.
-- PyMuPDF parsing with Vietnamese text normalization
-- Own BM25 search, cached results in about 4 ms
-- 3-layer design, 95.6% test coverage
-
-### Applied AI products
-
-**[AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction)**: turns a client brief into an AI ad video with Gemini and Veo on Vertex AI.
-
-**[AttendSift AI](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI)**: extracts attendance from chat messages with an LLM and checks every entry, 542 tests passing.
+| Step | What the team does | Example |
+|---|---|---|
+| 1. Define the problem and metric | Pick a metric that fits the data, not accuracy by default | Stroke data is 4.87% positive, so AUC-PR and recall |
+| 2. Set a baseline | Always keep a simple model to measure real gains | Decision Tree for stroke, "same day last year" for retail |
+| 3. Compare approaches | Try several data representations and models | 3 approaches for beehive audio, 5 models for durian leaves |
+| 4. Validate carefully | Prevent data leakage, validate over time, write tests | Rolling backtesting for retail, 95.6% test coverage for Notebook |
+| 5. Explain and state limits | Show why the model predicts what it does and where it fails | SHAP for stroke and retail, limitations in every project |
 
 ## Skills
 
-**Machine learning:** LightGBM, Gradient Boosted Trees, SVM, Random Forest, KNN, PCA, t-SNE
-**Deep learning:** CNN, Vision Transformer, EfficientNet, RegNet, transfer learning
-**Computer vision:** YOLO11, object detection, image classification, data labeling
-**Time series:** rolling backtesting, ensemble, calibration, leakage control
-**LLM and apps:** Claude API, Vertex AI, Python, Streamlit, Flask, PyMuPDF, ChromaDB
-**Evaluation:** precision, recall, F1, Macro-F1, MAE, R²
+| Area | Tools and techniques |
+|---|---|
+| Machine learning | LightGBM, Gradient Boosted Trees, SVM, Random Forest, KNN, PCA, t-SNE |
+| Deep learning | CNN, Vision Transformer, EfficientNet, RegNet, transfer learning |
+| Computer vision | YOLO11, object detection, image classification, data labeling |
+| Time series | Rolling backtesting, ensemble, calibration, leakage control |
+| LLM and apps | Claude API, Vertex AI, Python, Streamlit, Flask, PyMuPDF, ChromaDB |
+| Evaluation | Precision, recall, F1, Macro-F1, MAE, R² |
+
+## Leadership
+
+**Head of Mentors, FPTU AI and Robotics Challenge 2025**<br/>
+Coordinated mentors and taught Generative AI and prompt engineering. My team ranked first of 5 campuses in the AI round.
+
+**Science fair team support, Le Khiet High School for the Gifted (Quang Ngai)**<br/>
+First Prize at school level 2026–2027, selected for the provincial round. Project: a training and assessment device for abdominal-thrust first aid on a manikin.
+
+**FPT Student Ambassador, 2022 to 2025**<br/>
+Advised high school students across Central Vietnam. Led teams to first prize at Open Day 2023 and 2024.
 
 ## Achievements
 
@@ -76,21 +111,6 @@ Searches lecture PDFs and keeps the original structure: headings, figures, code 
 - AIT Awards AI Competition, participant (10/2025)
 - AI Olympiad, qualifying round, FPTU Da Nang
 - Leadership Training 2025, FPT University Da Nang
-
-## Leadership
-
-**Head of Mentors, FPTU AI and Robotics Challenge 2025**
-Coordinated mentors and taught Generative AI and prompt engineering. My team ranked first of 5 campuses in the AI round.
-
-**Science fair team support, Le Khiet High School for the Gifted (Quang Ngai)**
-First Prize at school level 2026–2027, selected for the provincial round. Project: a training and assessment device for abdominal-thrust first aid on a manikin.
-
-**FPT Student Ambassador, 2022 to 2025**
-Advised high school students across Central Vietnam. Led teams to first prize at Open Day 2023 and 2024.
-
-## Education
-
-**FPT University Da Nang**, Bachelor of Artificial Intelligence, 2022 to 2027
 
 ## Outside work
 

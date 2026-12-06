@@ -33,8 +33,8 @@ Anh/chị bấm vào thẻ hoặc tên có mũi tên → để mở phần chi t
 </tr>
 <tr>
 <td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c"><img src="assets/nav2/n4.jpg" width="100%" alt="Chứng chỉ" /></a><br/><a href="https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c"><b>Chứng chỉ →</b></a></td>
-<td width="33%" align="center"><a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/nav2/n5.jpg" width="100%" alt="Portfolio PDF" /></a><br/><a href="Dang-Gia-Khanh-Portfolio.pdf"><b>Portfolio PDF →</b></a></td>
 <td width="33%" align="center"><a href="https://github.com/giakhanh22102004abcd-cmyk?tab=repositories"><img src="assets/nav2/n6.jpg" width="100%" alt="GitHub" /></a><br/><a href="https://github.com/giakhanh22102004abcd-cmyk?tab=repositories"><b>Các repo →</b></a></td>
+<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507"><img src="assets/nav2/n7.jpg" width="100%" alt="Kỹ năng mềm" /></a><br/><a href="https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507"><b>Kỹ năng mềm →</b></a></td>
 </tr>
 </table>
 

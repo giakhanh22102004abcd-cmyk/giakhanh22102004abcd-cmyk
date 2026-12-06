@@ -28,7 +28,7 @@ Anh/chị bấm vào thẻ hoặc tên có mũi tên → để mở phần chi t
 <table>
 <tr>
 <td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b"><img src="assets/nav2/n1.jpg" width="100%" alt="Doanh nghiệp" /></a><br/><a href="https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b"><b>Doanh nghiệp →</b></a></td>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081e0a8bcdaa96de6fadf"><img src="assets/nav2/n2.jpg" width="100%" alt="Dự án AI" /></a><br/><a href="https://www.notion.so/42dadf769ce081e0a8bcdaa96de6fadf"><b>Dự án AI →</b></a></td>
+<td width="33%" align="center"><a href="https://www.notion.so/42eadf769ce081e1914ce405aca32bfe"><img src="assets/nav2/n2.jpg" width="100%" alt="Dự án AI" /></a><br/><a href="https://www.notion.so/42eadf769ce081e1914ce405aca32bfe"><b>Dự án AI →</b></a></td>
 <td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081529c37e9d04f14e40f"><img src="assets/nav2/n3.jpg" width="100%" alt="Dẫn dắt" /></a><br/><a href="https://www.notion.so/42dadf769ce081529c37e9d04f14e40f"><b>Dẫn dắt →</b></a></td>
 </tr>
 <tr>
@@ -107,6 +107,8 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 </tr>
 </table>
 
+**Ngoài công việc:** guitar, hiến máu tình nguyện, những chuyến từ thiện cùng bạn bè · [Xem phần Kỹ năng mềm →](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507)
+
 **Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến) · AI VIETNAM AIO-2026: 920/1000 và 1000/1000.
 
 ---
@@ -120,7 +122,7 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 <td width="25%" valign="top"><img src="assets/photos/c/biz-attendsift.jpg" width="100%" alt="AttendSift AI" /><br/><sub><b>NHÂN SỰ · CHẤM CÔNG</b></sub><br/><b>Bảng công tự động</b><br/>Tự tính OT, giờ nghỉ.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI"><b>AttendSift AI →</b></a></td>
 <td width="25%" valign="top"><img src="assets/photos/c/biz-tts.jpg" width="100%" alt="TTS Manager" /><br/><sub><b>NHÂN SỰ · THỰC TẬP SINH</b></sub><br/><b>Quản lý thực tập</b><br/>Tự tính đủ 88 buổi.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-"><b>TTS Manager →</b></a></td>
 <td width="25%" valign="top"><img src="assets/photos/c/biz-video.jpg" width="100%" alt="AI-bproduction" /><br/><sub><b>SẢN XUẤT · VIDEO</b></sub><br/><b>Video AI theo đơn</b><br/>Khách điền, AI tự dựng.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction"><b>AI-bproduction →</b></a></td>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-retail.jpg" width="100%" alt="Retail Forecasting" /><br/><sub><b>KINH DOANH · DOANH THU</b></sub><br/><b>Dự báo doanh thu</b><br/>Sát thực tế hơn 17.7%.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main"><b>Retail Forecasting →</b></a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-retail.jpg" width="100%" alt="Retail Forecasting" /><br/><sub><b>KINH DOANH · DOANH THU</b></sub><br/><b>Dự báo doanh thu</b><br/>Sai số thấp hơn mốc 23%.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main"><b>Retail Forecasting →</b></a></td>
 </tr>
 </table>
 
@@ -147,7 +149,7 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 #### 04 · Dự báo doanh thu · Retail Forecasting
 **Bài toán:** dự báo doanh thu và giá vốn theo ngày cho 548 ngày, học từ 3.833 ngày lịch sử.<br/>
 **Cách làm:** chỉ dùng thông tin biết trước (lịch, mùa vụ, Tết, khuyến mãi), kiểm định theo thời gian, ensemble LightGBM với mô hình mùa vụ.<br/>
-**Kết quả:** sát thực tế hơn 17.7%, R² 0.787; dashboard 7 trang, 32 bảng phân tích.
+**Kết quả:** sai số thấp hơn cách đoán "cùng ngày năm trước" khoảng 23%, R² 0,73–0,80; dashboard 7 trang, 32 bảng phân tích.
 
 </details>
 
@@ -155,7 +157,7 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 
 <img src="assets/ui/b03.jpg" width="100%" alt="03 · Dự án AI" />
 
-**Ba dự án tiêu biểu**, mỗi dự án có trang case study riêng trên Notion.
+**Ba dự án tiêu biểu.** Cả 9 dự án đều được viết như một bài báo trên Notion: bối cảnh, mục tiêu, kiến trúc, phân chia công việc, thực nghiệm, kết quả, tài liệu tham khảo và hướng tiếp theo · [Đọc cả 9 bài →](https://www.notion.so/42eadf769ce081e1914ce405aca32bfe)
 
 <table>
 <tr>
@@ -172,8 +174,8 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 |---|---|---|---|---|---|
 | 01 | **Stroke Risk Explainer** | Explainable ML | Recall 80% trên dữ liệu chỉ có 4.87% ca dương tính | ROC-AUC 0.833 · AUC-PR 0.229 | [repo](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) |
 | 02 | **Phân loại âm thanh tổ ong** | Audio AI | CNN ghép LightGBM vượt các mô hình lớn như ViT | Macro-F1 0.8052 | sắp có |
-| 03 | **Dự báo doanh thu bán lẻ** | Chuỗi thời gian | Ensemble cải thiện dự báo, không rò rỉ dữ liệu | +17.7% · R² 0.787 | [repo](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
-| 04 | **Phân loại bệnh lá sầu riêng** | Computer Vision | Chỉ dùng đặc trưng thủ công vẫn đạt F1 0.82 | F1 0.82 · 5 mô hình | sắp có |
+| 03 | **Dự báo doanh thu bán lẻ** | Chuỗi thời gian | Ensemble kiểm định theo thời gian, không rò rỉ dữ liệu | Sai số −23% · R² 0,73–0,80 | [repo](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) |
+| 04 | **Phân loại bệnh lá sầu riêng** | Computer Vision | Chỉ dùng đặc trưng thủ công vẫn đạt F1 0.82 | F1 0.82 · 5 mô hình | [repo](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification) |
 | 05 | **YOLO11 phát hiện người và đầu** | Computer Vision | Pipeline được dùng làm bài thực hành môn CV | 2 lớp · 3 mức xa gần | sắp có |
 | 06 | **Khánh AI Notebook** | Document AI | Tìm kiếm khoảng 4 ms, độ phủ kiểm thử 95.6% | 423 bài test | [repo](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) |
 | 07 | **AI-bproduction** | Generative AI | Gửi web cho khách, video AI tự tạo và chỉnh từng đoạn | 9 thể loại · 182 bài test | [repo](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) |

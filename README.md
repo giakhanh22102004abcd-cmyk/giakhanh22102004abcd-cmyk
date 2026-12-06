@@ -119,6 +119,14 @@ Bốn việc doanh nghiệp đang làm thủ công, và bốn công cụ em dẫ
 **Ý nghĩa:** công cụ tốt là công cụ không bắt người dùng đổi thói quen.
 
 #### 03 · Video quảng cáo AI · AI-bproduction
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="assets/video/ai-bproduction-ban-nhap.mp4"><img src="assets/video/poster-nhap.jpg" width="100%" alt="Bản nháp tự động" /></a><br/><b>Bản nháp tự động</b><br/><sub>Xưởng tự dựng từ phiếu yêu cầu · bấm để xem video</sub></td>
+<td width="50%" align="center"><a href="assets/video/ai-bproduction-ban-phim.mp4"><img src="assets/video/poster-phim.jpg" width="100%" alt="Bản phim" /></a><br/><b>Bản phim</b><br/><sub>Bản cải tiến, thương hiệu mẫu Haru · bấm để xem video</sub></td>
+</tr>
+</table>
+
 **Phía khách:** mở link, xem mẫu, chọn 1 trong 9 thể loại, trả lời bộ câu hỏi bằng tiếng Việt, Nhật hoặc Anh.<br/>
 **Phía xưởng:** yêu cầu tự vào xưởng, soát prompt theo 32 loại lỗi, Gemini và Veo tạo video từ ảnh sản phẩm thật, tinh chỉnh từng đoạn rồi giao khách.<br/>
 **Quy trình:** khách xem sản phẩm mẫu và trả lời bộ câu hỏi → thông tin được trích xuất cho đội sản xuất (có thể làm thủ công) → người phụ trách duyệt từng phần rồi đẩy sang xưởng → storyboard đọc được và kiểm soát được, viết brief, hoàn thiện phim.<br/>
@@ -239,6 +247,20 @@ Bốn việc doanh nghiệp đang làm thủ công, và bốn công cụ em dẫ
 **Thành tích khác:** AIO-2026 920/1000 và 1000/1000 · Leadership Training 2025 · AIT Awards AI Competition 10/2025 · Giải Nhì ICJS Hackathon.
 
 </details>
+
+---
+
+## 06 · Kỹ năng mềm
+
+<table>
+<tr><th width="22%">Nhóm</th><th width="40%">Hoạt động</th><th width="38%">Chi tiết</th></tr>
+<tr><td><b>Giao tiếp và thuyết trình</b></td><td>Kênh TikTok @giakhanhh2210 · Tư vấn tuyển sinh · Trình bày dự án tổ ong</td><td>Đời sống hằng ngày, từ lớp 12, khoảng 11.300 người theo dõi; các trường THPT ở Pleiku và Huế, hàng trăm học sinh mỗi buổi</td></tr>
+<tr><td><b>Làm việc nhóm và trách nhiệm</b></td><td>Trưởng nhóm 9 dự án AI · Đồng hành nhóm sửa web AI-bproduction · Cầu lông, bóng chuyền</td><td>Chia việc, theo dõi tiến độ, góp ý từng phần; chơi ở nhiều sân, tham gia nhiều hội nhóm</td></tr>
+<tr><td><b>Hoạt động cộng đồng</b></td><td>Hiến máu · Chuẩn bị hàng từ thiện · Chuyến đi tình nguyện</td><td>Hiến 250 ml tại đợt do Long Châu tổ chức ở trường, 03/2025; mang đồ ăn, bánh mì, gấu bông đến các điểm quanh Đà Nẵng và trại trẻ em</td></tr>
+<tr><td><b>Sở thích và cân bằng</b></td><td>Guitar · Đi chơi cùng bạn · Đọc sách</td><td>Guitar từ lớp 5, biểu diễn tại Beach Clean Up Day; sách về tư duy (Tư duy ngược), AI, lãnh đạo: tính toán rủi ro, tập trung đúng bài toán cần giải</td></tr>
+</table>
+
+[Xem chi tiết từng hoạt động trên Notion →](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507)
 
 ---
 

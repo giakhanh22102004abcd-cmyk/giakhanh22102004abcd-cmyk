@@ -5,14 +5,18 @@ Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵ
 
 [Email](mailto:giakhanh22102004abcd@gmail.com) · [Hồ sơ Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) · [Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf) · [Facebook](https://www.facebook.com/khanh.danggia.524) · [TikTok](https://www.tiktok.com/@giakhanhh2210)
 
-| Phần | Nội dung |
-|---|---|
-| [Doanh nghiệp](https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b) | Bốn công cụ thay việc thủ công tại B Productions |
-| [Dự án AI](https://www.notion.so/42eadf769ce081e1914ce405aca32bfe) | Chín dự án em làm trưởng nhóm |
-| [Dẫn dắt](https://www.notion.so/42dadf769ce081529c37e9d04f14e40f) | Từ dẫn đoàn đến dẫn Bộ phận AI |
-| [Chứng chỉ](https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c) | 55 khóa học trong 6 mảng kiến thức |
-| [Kỹ năng mềm](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507) | Giao tiếp, làm việc nhóm, cộng đồng, cân bằng |
-| [Các repo](https://github.com/giakhanh22102004abcd-cmyk?tab=repositories) | Mã nguồn, README và kiểm thử của từng dự án |
+<table>
+<tr>
+<td width="33%"><a href="https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b"><img src="assets/gh/nav1.png" width="100%" alt="Doanh nghiệp" /></a></td>
+<td width="33%"><a href="https://www.notion.so/42eadf769ce081e1914ce405aca32bfe"><img src="assets/gh/nav2.png" width="100%" alt="Dự án AI" /></a></td>
+<td width="33%"><a href="https://www.notion.so/42dadf769ce081529c37e9d04f14e40f"><img src="assets/gh/nav3.png" width="100%" alt="Dẫn dắt" /></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c"><img src="assets/gh/nav4.png" width="100%" alt="Chứng chỉ" /></a></td>
+<td width="33%"><a href="https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507"><img src="assets/gh/nav5.png" width="100%" alt="Kỹ năng mềm" /></a></td>
+<td width="33%"><a href="https://github.com/giakhanh22102004abcd-cmyk?tab=repositories"><img src="assets/gh/nav6.png" width="100%" alt="Các repo" /></a></td>
+</tr>
+</table>
 
 ---
 
@@ -51,15 +55,7 @@ Em giữ vai trò trưởng nhóm trong 9 dự án AI và hiện là Lead Bộ p
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="20%" align="center"><b>3</b><br/><sub>sản phẩm đang được dùng</sub></td>
-<td width="20%" align="center"><b>Hạng 1</b><br/><sub>trên 5 cơ sở, vòng AI</sub></td>
-<td width="20%" align="center"><b>1.390</b><br/><sub>bài kiểm thử tự động</sub></td>
-<td width="20%" align="center"><b>55</b><br/><sub>khóa học Coursera</sub></td>
-<td width="20%" align="center"><b>1000/1000</b><br/><sub>AIO-2026, Module 2</sub></td>
-</tr>
-</table>
+<img src="assets/gh/stats.png" width="100%" alt="3 sản phẩm đang được dùng · Hạng 1 trên 5 cơ sở · 1.390 bài kiểm thử · 55 khóa học · 1000/1000 AIO-2026" />
 
 **Nhận xét từ người làm cùng**
 

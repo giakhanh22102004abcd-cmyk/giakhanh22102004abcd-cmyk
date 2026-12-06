@@ -7,7 +7,7 @@ Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵ
 
 | Phần | Nội dung |
 |---|---|
-| [Doanh nghiệp](https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b) | Bốn công cụ thay việc làm tay tại B Productions |
+| [Doanh nghiệp](https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b) | Bốn công cụ thay việc thủ công tại B Productions |
 | [Dự án AI](https://www.notion.so/42eadf769ce081e1914ce405aca32bfe) | Chín dự án em làm trưởng nhóm |
 | [Dẫn dắt](https://www.notion.so/42dadf769ce081529c37e9d04f14e40f) | Từ dẫn đoàn đến dẫn Bộ phận AI |
 | [Chứng chỉ](https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c) | 55 khóa học trong 6 mảng kiến thức |
@@ -18,7 +18,7 @@ Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵ
 
 ## 01 · Em là ai
 
-> *Em chưa phải người giỏi chuyên môn nhất nhóm, nhưng em là người giữ cho cả nhóm cùng về đích.*
+Em giữ vai trò trưởng nhóm trong 9 dự án AI và hiện là Lead Bộ phận AI tại B Productions. Điểm mạnh của em là biến một việc đang làm thủ công thành công cụ chạy được, rồi đo bằng số để biết cách mới có thật sự tốt hơn hay không.
 
 <table>
 <tr>
@@ -26,34 +26,42 @@ Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵ
 
 **Cách em làm việc**
 
-Em làm trưởng nhóm trong cả 9 dự án: chia việc cho từng bạn, theo dõi tiến độ, và chọn cách làm tốt nhất dựa trên kết quả đo được.
+**Dẫn nhóm:** chia việc theo thế mạnh từng bạn, theo dõi tiến độ, chọn hướng làm dựa trên kết quả đo được.
 
-Em dùng AI để hỗ trợ viết code, sau đó tự chạy lại và kiểm tra từng kết quả, rồi viết báo cáo và trình bày cho mọi người.
+**Làm với AI:** dùng AI hỗ trợ viết code, nhưng mọi kết quả đều được em chạy lại và kiểm tra trước khi viết báo cáo.
 
-Em theo AI tạo sinh từ những ngày đầu. Hiện em là **Lead Bộ phận AI tại B Productions**, mỗi tuần dẫn dắt việc làm video quảng cáo bằng AI cho khách hàng.
+**Hiện tại:** phụ trách quy trình làm video quảng cáo bằng AI cho khách hàng hằng tuần tại B Productions.
 
 </td>
 <td width="50%" valign="top">
 
-**Em làm được gì**
+**Năng lực chính**
 
-**Lập trình:** Python là chính, thêm JavaScript, Java và SQL.
+**Lập trình:** Python (chính), JavaScript, Java, SQL.
 
-**Dự đoán từ dữ liệu:** dự báo doanh thu, đánh giá rủi ro bệnh (LightGBM, Random Forest).
+**Học máy trên dữ liệu bảng:** dự báo doanh thu, đánh giá nguy cơ đột quỵ (LightGBM, Random Forest).
 
-**Xử lý ảnh và âm thanh:** nhận diện người trong ảnh, phân loại âm thanh (YOLO11, CNN, ViT).
+**Thị giác máy tính và âm thanh:** phát hiện người trong ảnh, phân loại âm thanh (YOLO11, CNN, ViT).
 
-**AI tạo sinh:** đọc tin nhắn, viết nội dung, tạo video (Claude, Gemini, Veo).
+**AI tạo sinh:** trích xuất thông tin từ tin nhắn, tạo nội dung và video (Claude, Gemini, Veo).
 
-**Làm phần mềm chạy ổn định:** kiểm thử tự động, làm web (pytest, Flask, Docker).
+**Kỹ thuật phần mềm:** kiểm thử tự động, xây dựng web (pytest, Flask, Docker).
 
 </td>
 </tr>
 </table>
 
-| 3 | Top 1/5 | 1.390 | 55 | 1000/1000 |
-|:---:|:---:|:---:|:---:|:---:|
-| sản phẩm có người dùng | cơ sở, vòng AI | bài kiểm thử | khóa tự học | AIO-2026, Module 2 |
+<table>
+<tr>
+<td width="20%" align="center"><b>3</b><br/><sub>sản phẩm đang được dùng</sub></td>
+<td width="20%" align="center"><b>Hạng 1</b><br/><sub>trên 5 cơ sở, vòng AI</sub></td>
+<td width="20%" align="center"><b>1.390</b><br/><sub>bài kiểm thử tự động</sub></td>
+<td width="20%" align="center"><b>55</b><br/><sub>khóa học Coursera</sub></td>
+<td width="20%" align="center"><b>1000/1000</b><br/><sub>AIO-2026, Module 2</sub></td>
+</tr>
+</table>
+
+**Nhận xét từ người làm cùng**
 
 <table>
 <tr>
@@ -61,7 +69,7 @@ Em theo AI tạo sinh từ những ngày đầu. Hiện em là **Lead Bộ phậ
 
 **“Khi làm việc thì cực kỳ nghiêm túc, kỹ càng và chuẩn chỉnh.”**
 
-Em trình bày thể lệ rõ ràng, đọc câu hỏi riêng của học sinh cho cả nhóm cùng nghe.
+Em trình bày thể lệ rõ ràng và đọc câu hỏi riêng của từng học sinh cho cả nhóm cùng nghe.
 
 <sub><b>Đội VIBE · THPT Đakrông, Quảng Trị · 7/2025</b></sub>
 
@@ -70,7 +78,7 @@ Em trình bày thể lệ rõ ràng, đọc câu hỏi riêng của học sinh c
 
 **“Cô nhờ em lead mấy bạn thật chặt.”**
 
-Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đội giữ kỷ luật.
+Phụ huynh đầu tư toàn bộ kinh phí robot cho vòng 2, nên cô giao em dẫn đội và giữ kỷ luật.
 
 <sub><b>Giáo viên phụ trách đội thi · 7/2025</b></sub>
 
@@ -78,7 +86,7 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 </tr>
 </table>
 
-**Ngoài công việc:** guitar, hiến máu tình nguyện, những chuyến từ thiện cùng bạn bè · [Kỹ năng mềm →](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507)
+**Ngoài giờ làm:** chơi guitar, hiến máu tình nguyện, tham gia các chuyến từ thiện cùng bạn bè · [Kỹ năng mềm →](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507)
 
 **Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến) · AI VIETNAM AIO-2026: 920/1000 và 1000/1000.
 
@@ -88,14 +96,14 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 
 <img src="assets/cover/s1.jpg" width="100%" alt="Doanh nghiệp" />
 
-**Bốn việc doanh nghiệp đang làm tay, em dẫn nhóm làm công cụ thay.**
+Bốn việc doanh nghiệp đang làm thủ công, và bốn công cụ em dẫn nhóm xây dựng để thay thế.
 
 <table>
 <tr>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-attendsift.jpg" width="100%" alt="AttendSift AI" /><br/><sub><b>NHÂN SỰ · CHẤM CÔNG</b></sub><br/><b>Bảng công tự động</b><br/>Tự tính OT, giờ nghỉ.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI">AttendSift AI →</a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-attendsift.jpg" width="100%" alt="AttendSift AI" /><br/><sub><b>NHÂN SỰ · CHẤM CÔNG</b></sub><br/><b>Bảng công tự động</b><br/>Tự tính tăng ca và giờ nghỉ.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI">AttendSift AI →</a></td>
 <td width="25%" valign="top"><img src="assets/photos/c/biz-tts.jpg" width="100%" alt="TTS Manager" /><br/><sub><b>NHÂN SỰ · THỰC TẬP SINH</b></sub><br/><b>Quản lý thực tập</b><br/>Tự tính đủ 88 buổi.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-">TTS Manager →</a></td>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-video.jpg" width="100%" alt="AI-bproduction" /><br/><sub><b>SẢN XUẤT · VIDEO</b></sub><br/><b>Video AI theo đơn</b><br/>Khách điền, AI tự dựng.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction">AI-bproduction →</a></td>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-retail.jpg" width="100%" alt="Retail Forecasting" /><br/><sub><b>KINH DOANH · DOANH THU</b></sub><br/><b>Dự báo doanh thu</b><br/>Sai số thấp hơn mốc 23%.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main">Retail Forecasting →</a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-video.jpg" width="100%" alt="AI-bproduction" /><br/><sub><b>SẢN XUẤT · VIDEO</b></sub><br/><b>Video AI theo đơn</b><br/>Khách điền phiếu, xưởng dựng bằng AI.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction">AI-bproduction →</a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-retail.jpg" width="100%" alt="Retail Forecasting" /><br/><sub><b>KINH DOANH · DOANH THU</b></sub><br/><b>Dự báo doanh thu</b><br/>Sai số thấp hơn mốc cũ 23%.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main">Retail Forecasting →</a></td>
 </tr>
 </table>
 

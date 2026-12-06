@@ -1,46 +1,22 @@
-<div align="center">
+<img src="assets/cover/cover.jpg" width="100%" alt="Đặng Gia Khánh · AI Engineer Intern" />
 
-<img src="assets/photos/portrait.jpg" width="170" alt="Đặng Gia Khánh" />
-
-# ĐẶNG GIA KHÁNH
-
-**AI Engineer Intern · Trưởng nhóm 9 dự án AI · Lead Bộ phận AI tại B Productions**<br/>
+**Đặng Gia Khánh** · AI Engineer Intern · Lead Bộ phận AI tại B Productions<br/>
 Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng
 
-<a href="mailto:giakhanh22102004abcd@gmail.com"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
-<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
-<a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
+[Email](mailto:giakhanh22102004abcd@gmail.com) · [Hồ sơ Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) · [Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf) · [Facebook](https://www.facebook.com/khanh.danggia.524) · [TikTok](https://www.tiktok.com/@giakhanhh2210)
 
-<table>
-<tr>
-<td width="33%"><img src="assets/ui/s-3.jpg" width="100%" alt="3 sản phẩm có người dùng" /></td>
-<td width="33%"><img src="assets/ui/s-top.jpg" width="100%" alt="Top 1/5 cơ sở" /></td>
-<td width="33%"><img src="assets/ui/s-1390.jpg" width="100%" alt="1.390 bài kiểm thử" /></td>
-</tr>
-</table>
-
-</div>
-
-### Lối tắt
-
-Anh/chị bấm vào thẻ hoặc tên có mũi tên → để mở phần chi tiết ạ.
-
-<table>
-<tr>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b"><img src="assets/nav2/n1.jpg" width="100%" alt="Doanh nghiệp" /></a><br/><a href="https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b"><b>Doanh nghiệp →</b></a></td>
-<td width="33%" align="center"><a href="https://www.notion.so/42eadf769ce081e1914ce405aca32bfe"><img src="assets/nav2/n2.jpg" width="100%" alt="Dự án AI" /></a><br/><a href="https://www.notion.so/42eadf769ce081e1914ce405aca32bfe"><b>Dự án AI →</b></a></td>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081529c37e9d04f14e40f"><img src="assets/nav2/n3.jpg" width="100%" alt="Dẫn dắt" /></a><br/><a href="https://www.notion.so/42dadf769ce081529c37e9d04f14e40f"><b>Dẫn dắt →</b></a></td>
-</tr>
-<tr>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c"><img src="assets/nav2/n4.jpg" width="100%" alt="Chứng chỉ" /></a><br/><a href="https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c"><b>Chứng chỉ →</b></a></td>
-<td width="33%" align="center"><a href="https://github.com/giakhanh22102004abcd-cmyk?tab=repositories"><img src="assets/nav2/n6.jpg" width="100%" alt="GitHub" /></a><br/><a href="https://github.com/giakhanh22102004abcd-cmyk?tab=repositories"><b>Các repo →</b></a></td>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507"><img src="assets/nav2/n7.jpg" width="100%" alt="Kỹ năng mềm" /></a><br/><a href="https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507"><b>Kỹ năng mềm →</b></a></td>
-</tr>
-</table>
+| Phần | Nội dung |
+|---|---|
+| [Doanh nghiệp](https://www.notion.so/42dadf769ce081fc80f2dc41872ae83b) | Bốn công cụ thay việc làm tay tại B Productions |
+| [Dự án AI](https://www.notion.so/42eadf769ce081e1914ce405aca32bfe) | Chín dự án em làm trưởng nhóm |
+| [Dẫn dắt](https://www.notion.so/42dadf769ce081529c37e9d04f14e40f) | Từ dẫn đoàn đến dẫn Bộ phận AI |
+| [Chứng chỉ](https://www.notion.so/42dadf769ce081a6a18ad7347e5b422c) | 55 khóa học trong 6 mảng kiến thức |
+| [Kỹ năng mềm](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507) | Giao tiếp, làm việc nhóm, cộng đồng, cân bằng |
+| [Các repo](https://github.com/giakhanh22102004abcd-cmyk?tab=repositories) | Mã nguồn, README và kiểm thử của từng dự án |
 
 ---
 
-<img src="assets/ui/b01.jpg" width="100%" alt="01 · Em là ai" />
+## 01 · Em là ai
 
 > *Em chưa phải người giỏi chuyên môn nhất nhóm, nhưng em là người giữ cho cả nhóm cùng về đích.*
 
@@ -48,7 +24,7 @@ Anh/chị bấm vào thẻ hoặc tên có mũi tên → để mở phần chi t
 <tr>
 <td width="50%" valign="top">
 
-**CÁCH EM LÀM VIỆC**
+**Cách em làm việc**
 
 Em làm trưởng nhóm trong cả 9 dự án: chia việc cho từng bạn, theo dõi tiến độ, và chọn cách làm tốt nhất dựa trên kết quả đo được.
 
@@ -59,7 +35,7 @@ Em theo AI tạo sinh từ những ngày đầu. Hiện em là **Lead Bộ phậ
 </td>
 <td width="50%" valign="top">
 
-**EM LÀM ĐƯỢC GÌ**
+**Em làm được gì**
 
 **Lập trình:** Python là chính, thêm JavaScript, Java và SQL.
 
@@ -75,14 +51,9 @@ Em theo AI tạo sinh từ những ngày đầu. Hiện em là **Lead Bộ phậ
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="25%"><img src="assets/ui/s-55.jpg" width="100%" alt="55 khóa tự học" /></td>
-<td width="25%"><img src="assets/ui/s-1000.jpg" width="100%" alt="1000/1000 điểm AIO" /></td>
-<td width="25%"><img src="assets/ui/s-66.jpg" width="100%" alt="6/6 mảng đã dùng" /></td>
-<td width="25%"><img src="assets/ui/s-week.jpg" width="100%" alt="Mỗi tuần thử công cụ mới" /></td>
-</tr>
-</table>
+| 3 | Top 1/5 | 1.390 | 55 | 1000/1000 |
+|:---:|:---:|:---:|:---:|:---:|
+| sản phẩm có người dùng | cơ sở, vòng AI | bài kiểm thử | khóa tự học | AIO-2026, Module 2 |
 
 <table>
 <tr>
@@ -107,22 +78,24 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 </tr>
 </table>
 
-**Ngoài công việc:** guitar, hiến máu tình nguyện, những chuyến từ thiện cùng bạn bè · [Xem phần Kỹ năng mềm →](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507)
+**Ngoài công việc:** guitar, hiến máu tình nguyện, những chuyến từ thiện cùng bạn bè · [Kỹ năng mềm →](https://www.notion.so/42dadf769ce081fc9ff7c6cac27e5507)
 
 **Học vấn:** Cử nhân Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng, 2022 – 2027 (dự kiến) · AI VIETNAM AIO-2026: 920/1000 và 1000/1000.
 
 ---
 
-<img src="assets/ui/b02.jpg" width="100%" alt="02 · Bài toán doanh nghiệp" />
+## 02 · Doanh nghiệp
+
+<img src="assets/cover/s1.jpg" width="100%" alt="Doanh nghiệp" />
 
 **Bốn việc doanh nghiệp đang làm tay, em dẫn nhóm làm công cụ thay.**
 
 <table>
 <tr>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-attendsift.jpg" width="100%" alt="AttendSift AI" /><br/><sub><b>NHÂN SỰ · CHẤM CÔNG</b></sub><br/><b>Bảng công tự động</b><br/>Tự tính OT, giờ nghỉ.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI"><b>AttendSift AI →</b></a></td>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-tts.jpg" width="100%" alt="TTS Manager" /><br/><sub><b>NHÂN SỰ · THỰC TẬP SINH</b></sub><br/><b>Quản lý thực tập</b><br/>Tự tính đủ 88 buổi.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-"><b>TTS Manager →</b></a></td>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-video.jpg" width="100%" alt="AI-bproduction" /><br/><sub><b>SẢN XUẤT · VIDEO</b></sub><br/><b>Video AI theo đơn</b><br/>Khách điền, AI tự dựng.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction"><b>AI-bproduction →</b></a></td>
-<td width="25%" valign="top"><img src="assets/photos/c/biz-retail.jpg" width="100%" alt="Retail Forecasting" /><br/><sub><b>KINH DOANH · DOANH THU</b></sub><br/><b>Dự báo doanh thu</b><br/>Sai số thấp hơn mốc 23%.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main"><b>Retail Forecasting →</b></a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-attendsift.jpg" width="100%" alt="AttendSift AI" /><br/><sub><b>NHÂN SỰ · CHẤM CÔNG</b></sub><br/><b>Bảng công tự động</b><br/>Tự tính OT, giờ nghỉ.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI">AttendSift AI →</a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-tts.jpg" width="100%" alt="TTS Manager" /><br/><sub><b>NHÂN SỰ · THỰC TẬP SINH</b></sub><br/><b>Quản lý thực tập</b><br/>Tự tính đủ 88 buổi.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-">TTS Manager →</a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-video.jpg" width="100%" alt="AI-bproduction" /><br/><sub><b>SẢN XUẤT · VIDEO</b></sub><br/><b>Video AI theo đơn</b><br/>Khách điền, AI tự dựng.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction">AI-bproduction →</a></td>
+<td width="25%" valign="top"><img src="assets/photos/c/biz-retail.jpg" width="100%" alt="Retail Forecasting" /><br/><sub><b>KINH DOANH · DOANH THU</b></sub><br/><b>Dự báo doanh thu</b><br/>Sai số thấp hơn mốc 23%.<br/><a href="https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main">Retail Forecasting →</a></td>
 </tr>
 </table>
 
@@ -144,7 +117,8 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 #### 03 · Video quảng cáo AI · AI-bproduction
 **Phía khách:** mở link, xem mẫu, chọn 1 trong 9 thể loại, trả lời bộ câu hỏi bằng tiếng Việt, Nhật hoặc Anh.<br/>
 **Phía xưởng:** yêu cầu tự vào xưởng, soát prompt theo 32 loại lỗi, Gemini và Veo tạo video từ ảnh sản phẩm thật, tinh chỉnh từng đoạn rồi giao khách.<br/>
-**Ý nghĩa:** doanh nghiệp chỉ cần gửi một đường link. Đây là việc em đang dẫn dắt mỗi tuần với vai trò Lead Bộ phận AI.
+**Quy trình:** khách xem sản phẩm mẫu và trả lời bộ câu hỏi → thông tin được trích xuất cho đội sản xuất (có thể làm thủ công) → người phụ trách duyệt từng phần rồi đẩy sang xưởng → storyboard đọc được và kiểm soát được, viết brief, hoàn thiện phim.<br/>
+**Phần em phụ trách:** Lead Bộ phận AI; phân chia việc cho các bạn sửa web và giao diện, đồng hành cùng các bạn và góp ý từng phần cho cụ thể.
 
 #### 04 · Dự báo doanh thu · Retail Forecasting
 **Bài toán:** dự báo doanh thu và giá vốn theo ngày cho 548 ngày, học từ 3.833 ngày lịch sử.<br/>
@@ -155,15 +129,17 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 
 ---
 
-<img src="assets/ui/b03.jpg" width="100%" alt="03 · Dự án AI" />
+## 03 · Dự án AI
+
+<img src="assets/cover/s2.jpg" width="100%" alt="Dự án AI" />
 
 **Ba dự án tiêu biểu.** Cả 9 dự án đều được viết như một bài báo trên Notion: bối cảnh, mục tiêu, kiến trúc, phân chia công việc, thực nghiệm, kết quả, tài liệu tham khảo và hướng tiếp theo · [Đọc cả 9 bài →](https://www.notion.so/42eadf769ce081e1914ce405aca32bfe)
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081e092d1e4837c559a5d"><img src="assets/poster/pj-beehive.jpg" width="100%" alt="Phân loại âm thanh tổ ong" /></a><br/><a href="https://www.notion.so/42dadf769ce081e092d1e4837c559a5d"><b>Âm thanh tổ ong →</b></a></td>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce0816cb68bf00b5a2d2890"><img src="assets/poster/pj-stroke.jpg" width="100%" alt="Stroke Risk Explainer" /></a><br/><a href="https://www.notion.so/42dadf769ce0816cb68bf00b5a2d2890"><b>Stroke Risk Explainer →</b></a></td>
-<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce08108904dec15851cb430"><img src="assets/poster/pj-yolo.jpg" width="100%" alt="YOLO11" /></a><br/><a href="https://www.notion.so/42dadf769ce08108904dec15851cb430"><b>YOLO11 người và đầu →</b></a></td>
+<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce081e092d1e4837c559a5d"><img src="assets/poster/pj-beehive.jpg" width="100%" alt="Phân loại âm thanh tổ ong" /></a><br/><a href="https://www.notion.so/42dadf769ce081e092d1e4837c559a5d">Âm thanh tổ ong →</a></td>
+<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce0816cb68bf00b5a2d2890"><img src="assets/poster/pj-stroke.jpg" width="100%" alt="Stroke Risk Explainer" /></a><br/><a href="https://www.notion.so/42dadf769ce0816cb68bf00b5a2d2890">Stroke Risk Explainer →</a></td>
+<td width="33%" align="center"><a href="https://www.notion.so/42dadf769ce08108904dec15851cb430"><img src="assets/poster/pj-yolo.jpg" width="100%" alt="YOLO11" /></a><br/><a href="https://www.notion.so/42dadf769ce08108904dec15851cb430">YOLO11 người và đầu →</a></td>
 </tr>
 </table>
 
@@ -188,7 +164,9 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 
 ---
 
-<img src="assets/ui/b04.jpg" width="100%" alt="04 · Dẫn dắt" />
+## 04 · Dẫn dắt
+
+<img src="assets/cover/s3.jpg" width="100%" alt="Dẫn dắt" />
 
 <table>
 <tr>
@@ -221,14 +199,16 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 
 ---
 
-<img src="assets/ui/b05.jpg" width="100%" alt="05 · Chứng chỉ" />
+## 05 · Chứng chỉ
+
+<img src="assets/cover/s4.jpg" width="100%" alt="Chứng chỉ" />
 
 <table>
 <tr>
-<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM"><img src="assets/certcard/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /></a><br/><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM"><b>Xác minh ↗</b></a></td>
-<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/BKLV4059JH0D"><img src="assets/certcard/BKLV4059JH0D.jpg" width="100%" alt="Math for ML" /></a><br/><a href="https://coursera.org/verify/specialization/BKLV4059JH0D"><b>Xác minh ↗</b></a></td>
-<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ"><img src="assets/certcard/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /></a><br/><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ"><b>Xác minh ↗</b></a></td>
-<td width="25%" align="center"><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ"><img src="assets/certcard/LZJ5QRYSZMTJ.jpg" width="100%" alt="Ethical AI" /></a><br/><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ"><b>Xác minh ↗</b></a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM"><img src="assets/certcard/SEMHHLSW9TDM.jpg" width="100%" alt="Big Data" /></a><br/><a href="https://coursera.org/verify/specialization/SEMHHLSW9TDM">Xác minh ↗</a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/BKLV4059JH0D"><img src="assets/certcard/BKLV4059JH0D.jpg" width="100%" alt="Math for ML" /></a><br/><a href="https://coursera.org/verify/specialization/BKLV4059JH0D">Xác minh ↗</a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ"><img src="assets/certcard/E7N9VZX3P7ZZ.jpg" width="100%" alt="AI Foundations" /></a><br/><a href="https://coursera.org/verify/specialization/E7N9VZX3P7ZZ">Xác minh ↗</a></td>
+<td width="25%" align="center"><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ"><img src="assets/certcard/LZJ5QRYSZMTJ.jpg" width="100%" alt="Ethical AI" /></a><br/><a href="https://coursera.org/verify/professional-cert/LZJ5QRYSZMTJ">Xác minh ↗</a></td>
 </tr>
 </table>
 
@@ -258,19 +238,42 @@ Phụ huynh đầu tư toàn bộ kinh phí robot vòng 2, cô giao em dẫn đ�
 
 ---
 
-<img src="assets/ui/b06.jpg" width="100%" alt="Liên hệ" />
+## Về em
 
-<div align="center">
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Bốn công cụ cho doanh nghiệp, chín dự án AI, một cách làm: hiểu đúng việc người dùng đang làm tay, dùng AI vừa đủ để giải, rồi đo kết quả bằng số.**
+**Lĩnh vực**
 
-Em rất mong được trò chuyện cùng anh/chị về vị trí **AI Engineer Intern**.<br/>
-Anh/chị chỉ cần gửi một email, em sẽ gửi lại CV một trang, các khung giờ phỏng vấn và demo trực tiếp dự án anh/chị chọn ạ.
+Trí tuệ Nhân tạo<br/>
+Thị giác máy tính<br/>
+Xử lý âm thanh<br/>
+Phân tích và dự báo dữ liệu<br/>
+Tự động hóa quy trình
 
-<a href="mailto:giakhanh22102004abcd@gmail.com"><img src="assets/cta/email.svg" height="60" alt="Gửi email cho em"></a>
-<a href="https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4"><img src="assets/cta/notion.svg" height="60" alt="Case study trên Notion"></a>
-<a href="Dang-Gia-Khanh-Portfolio.pdf"><img src="assets/cta/pdf.svg" height="60" alt="Tải Portfolio PDF"></a>
+</td>
+<td width="33%" valign="top">
 
-**giakhanh22102004abcd@gmail.com** · [Facebook](https://www.facebook.com/khanh.danggia.524) · TikTok @giakhanhh2210 · Đà Nẵng
+**Hiện tại**
 
-</div>
+Lead Bộ phận AI, B Productions<br/>
+Sinh viên năm cuối, Đại học FPT Đà Nẵng<br/>
+Vị trí đang tìm: AI Engineer Intern<br/>
+Python, JavaScript, Java, SQL
+
+</td>
+<td width="33%" valign="top">
+
+**Liên hệ**
+
+[giakhanh22102004abcd@gmail.com](mailto:giakhanh22102004abcd@gmail.com)<br/>
+[Hồ sơ trên Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4)<br/>
+[Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf)<br/>
+[Facebook](https://www.facebook.com/khanh.danggia.524) · [TikTok](https://www.tiktok.com/@giakhanhh2210)
+
+</td>
+</tr>
+</table>
+
+<sub>Cập nhật tháng 12/2026</sub>

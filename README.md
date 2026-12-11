@@ -3,7 +3,7 @@
 **Đặng Gia Khánh** · AI Engineer Intern · Lead Bộ phận AI tại B Productions<br/>
 Sinh viên năm cuối ngành Trí tuệ Nhân tạo, Đại học FPT Đà Nẵng
 
-[Email](mailto:giakhanh22102004abcd@gmail.com) · [Hồ sơ Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) · [Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf) · [Facebook](https://www.facebook.com/khanh.danggia.524) · [TikTok](https://www.tiktok.com/@giakhanhh2210)
+[Email](mailto:giakhanh22102004abcd@gmail.com) · [Hồ sơ Notion](https://www.notion.so/42dadf769ce081a686d3ee6a6cf07eb4) · [Portfolio PDF](Dang-Gia-Khanh-Portfolio.pdf) · [CV (AI · Marketing)](cv/) · [Facebook](https://www.facebook.com/khanh.danggia.524) · [TikTok](https://www.tiktok.com/@giakhanhh2210)
 
 <table>
 <tr>

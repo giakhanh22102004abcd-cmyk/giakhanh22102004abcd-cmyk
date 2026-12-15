@@ -6,7 +6,7 @@
 
 Tôi phụ trách bộ phận AI tại **B Productions** và đang học năm cuối ngành Trí tuệ nhân tạo tại **Đại học FPT Đà Nẵng**. Tôi ứng tuyển vị trí **AI Engineer Intern**, tập trung vào những công việc lặp lại mà người dùng vẫn cần kiểm tra kết quả.
 
-[**Trao đổi với tôi**](https://giakhanh22102004abcd-cmyk.github.io/#lien-he) · [Website](https://giakhanh22102004abcd-cmyk.github.io/) · [CV có ảnh](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf?v=7) · [CV một cột](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf?v=7) · [Nhật ký trên Notion](https://app.notion.com/p/ng-Gia-Kh-nh-Portfolio-AI-Engineer-c419a2d4506983d0a53b01bd12ce4331)
+[**Trao đổi với tôi**](https://giakhanh22102004abcd-cmyk.github.io/#lien-he) · [Website](https://giakhanh22102004abcd-cmyk.github.io/) · [CV có ảnh](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf?v=8) · [CV một cột](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf?v=8) · [Nhật ký trên Notion](https://app.notion.com/p/ng-Gia-Kh-nh-Portfolio-AI-Engineer-c419a2d4506983d0a53b01bd12ce4331)
 
 ## Bạn muốn xem phần nào?
 

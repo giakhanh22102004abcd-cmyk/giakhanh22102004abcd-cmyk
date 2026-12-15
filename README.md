@@ -2,7 +2,7 @@
 
 # Đặng Gia Khánh · AI Engineer Intern
 
-[**Website cá nhân**](https://giakhanh22102004abcd-cmyk.github.io/) · [CV có ảnh](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf) · [CV một cột](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf) · [Số liệu và nguồn](https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk.github.io/blob/main/KIEM-CHUNG.md) · [Notion](https://app.notion.com/p/ng-Gia-Kh-nh-Portfolio-AI-Engineer-c419a2d4506983d0a53b01bd12ce4331) · [Email](mailto:giakhanh22102004abcd@gmail.com)
+[**Website cá nhân**](https://giakhanh22102004abcd-cmyk.github.io/) · [CV có ảnh](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf) · [CV một cột](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf) · [Số liệu và nguồn](https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk.github.io/blob/main/KIEM-CHUNG.md) · [Notion](https://app.notion.com/p/ng-Gia-Kh-nh-Portfolio-AI-Engineer-c419a2d4506983d0a53b01bd12ce4331) · [khanhdgqe180087@fpt.edu.vn](mailto:khanhdgqe180087@fpt.edu.vn) · 0974 400 568
 
 Tôi là sinh viên năm cuối ngành Trí tuệ Nhân tạo tại **Đại học FPT Đà Nẵng**, dự kiến tốt nghiệp tháng 9/2027. Tôi đã dẫn dắt **9 dự án AI** và hiện phụ trách bộ phận AI tại **B Productions**.
 

@@ -7,22 +7,45 @@
 
 I’m looking for an **AI engineering internship**. I’m in my final year studying artificial intelligence at **FPT University in Da Nang, Vietnam**, and expect to graduate in September 2027.
 
-<a href="https://giakhanh22102004abcd-cmyk.github.io/">Portfolio</a> · <a href="https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf?v=8">CV (VI)</a> · <a href="https://giakhanh22102004abcd-cmyk.github.io/bio/">Contact</a> · <a href="https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk/blob/main/README.md">Tiếng&nbsp;Việt</a>
+<a href="https://giakhanh22102004abcd-cmyk.github.io/">Portfolio</a> · <a href="https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf?v=9">CV (VI)</a> · <a href="https://giakhanh22102004abcd-cmyk.github.io/bio/">Contact</a> · <a href="https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk/blob/main/README.md">Tiếng&nbsp;Việt</a>
 
-I lead the AI team at **B Productions**. We built four tools for timekeeping, internship scheduling, document search and video review.
+I lead the AI team at **B Productions**. I coordinate two team members and designed a seven-step video production workflow. We built four tools for timekeeping, internship scheduling, document search and video review.
 
-## Selected projects
+## Selected AI projects
+
+### [Durian disease classification](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification) · When should the app ask for a new photo?
+
+*Student team lead at FPT · PyTorch, ConvNeXt-Tiny, FastAPI*
+
+We fine-tuned ConvNeXt-Tiny to distinguish 16 tree conditions. It classified **2,569 of 2,637 test images correctly (97.4%)**. At a confidence threshold of 0.76, the app requested 52 retakes. All four sources appear in both training and test sets, so performance in a new orchard remains an open question.
+
+[Training](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/scripts/08_more_data.py#L96-L132) · [Image API](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/src/durian_leaf/serve/api.py#L110) · [Results by source](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/models/durian_v3.json)
+
+### [Khánh AI Notebook](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) · Searching PDFs with page references
+
+*Team lead · Python, PyMuPDF, BM25, Streamlit*
+
+We evaluated retrieval on 83 questions we labeled ourselves. The first result matched the requested section in **25 of 26 title searches**. For natural language questions, **12 of 20** had a relevant passage in the top five.
+
+[BM25 ranking](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/ai_notebook/pdf/search.py#L184-L260) · [Results by query type](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L40-L51) · [Failed query](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L108)
 
 ### [Nghe Tổ](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification) · Detecting signs of queen loss in hive audio
 
 *Student team lead at FPT · Python, scikit-learn*
 
-We analyzed **118 hours of audio from four hives** to help beekeepers decide which hive to inspect first. We used each hive’s first 12 hours as a baseline and averaged scores over a rolling 24-hour window.
+We combined logistic regression and random forests to analyze **118 hours of audio from four hives**. The goal was to help beekeepers decide which hive to inspect first. We used each hive’s first 12 hours as a baseline and averaged scores over a rolling 24-hour window.
 
 - Holding out one hive at a time gave an [AUROC of 0.81](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/4711ecf91bba69c08fac63520215ba71c43f4db8/reports/final.json#L28-L36).
 - Holding out an entire queen removal event lowered [AUROC to 0.59](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/4711ecf91bba69c08fac63520215ba71c43f4db8/reports/final.json#L419-L427).
 
 With only two removal events, we can’t yet tell how well the model would work at another apiary.
+
+[Compare all three evaluation splits](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/main/scripts/summarize_auroc.py)
+
+## Software at B Productions
+
+<details>
+<summary>AttendSift AI · Resolving ambiguous names on timesheets</summary>
 
 ### [AttendSift AI](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) · Turning Chatwork messages into timesheets
 
@@ -35,6 +58,11 @@ How should a timesheet handle two employees named Quân? Our [regression test](h
 
 The [October 21, 2026 test report](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI/blob/8e283a26d2b0e8a7f78453306e3547b2d151356e/docs/verification/chamcongmautrang-2026-10-21-phan-loai.json#L6-L7) records 542 tests passed and one skipped.
 
+</details>
+
+<details>
+<summary>TTS Manager · Fixing 379 overcounts in 20,000 simulations</summary>
+
 ### [TTS Manager](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) · Counting shifts when an intern leaves early
 
 *Project lead · JavaScript, Google Apps Script, Go*
@@ -43,19 +71,16 @@ The tool could credit an intern with all 88 required shifts once the scheduled e
 
 Across **20,000 simulated schedules**, [overcounts fell from 379 to zero](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-/blob/5ffd35931f748595f1c2be519a29f9c43e0cb39d/kiem-chung/KET-QUA.md?plain=1#L22-L33). The web, desktop and Apps Script versions all matched an independent Python calculation.
 
-<details>
-<summary><strong>Five more projects and a vision exercise</strong></summary>
+</details>
 
-- [Khánh AI Notebook](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) ranks passages with BM25 and links each result back to its source PDF page.
-- [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) keeps product photos separate from visual references so editors can review each scene before export.
-- [Durian tree classification](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification) uses ConvNeXt-Tiny to classify images of leaves, fruit, branches and trunks.
-- [Retail forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) compares daily revenue forecasts against a baseline that uses sales on the same date a year earlier.
-- [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) uses TreeSHAP to explain model scores on survey data about self-reported stroke history.
+## Other projects and coursework
+
+- [AI-bproduction](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction) uses Gemini, Veo and FFmpeg to produce videos. Editors [review each scene](https://github.com/giakhanh22102004abcd-cmyk/AI-bproduction/blob/4c1ca89ab066fd58da860c2cbcf33f0852aa7012/OpenMontage/workshop/quality.py) before export.
+- [Retail forecasting](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main) reduced [daily MAE by 23.0–24.4%](https://github.com/giakhanh22102004abcd-cmyk/Retail-Analytics-Forecasting-main/blob/d44c0d1d7171113689b00529c1f51b60c1af7402/outputs/backtest/backtest_metrics.csv) against a prior-year baseline across three overlapping backtests.
+- [Stroke Risk Explainer](https://github.com/giakhanh22102004abcd-cmyk/stroke-risk-explainer) uses TreeSHAP to explain LightGBM scores on survey data about self-reported stroke history.
 - [YOLO11 exercise](https://giakhanh22102004abcd-cmyk.github.io/#du-an-yolo) uses the size of person and head detections to estimate relative distance in an image.
 
 [Browse all projects](https://giakhanh22102004abcd-cmyk.github.io/#du-an) · [Evidence and evaluation notes](https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk.github.io/blob/main/KIEM-CHUNG.md)
-
-</details>
 
 ## Mentoring
 
@@ -63,4 +88,4 @@ I led the mentoring team for the **2025 FPT U AI & Robotics Challenge**. A high 
 
 ## Contact
 
-[khanhdgqe180087@fpt.edu.vn](mailto:khanhdgqe180087@fpt.edu.vn) · [Single-column CV (Vietnamese)](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf?v=8) · [Background](https://giakhanh22102004abcd-cmyk.github.io/#ve-toi)
+[khanhdgqe180087@fpt.edu.vn](mailto:khanhdgqe180087@fpt.edu.vn) · [Single-column CV (Vietnamese)](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf?v=9) · [Background](https://giakhanh22102004abcd-cmyk.github.io/#ve-toi)

@@ -19,7 +19,7 @@ I lead the AI team at **B Productions**. I coordinate two team members and desig
 
 We fine-tuned ConvNeXt-Tiny to distinguish 16 tree conditions. It classified **2,569 of 2,637 test images correctly (97.4%)**. At a confidence threshold of 0.76, the app requested 52 retakes. All four sources appear in both training and test sets, so performance in a new orchard remains an open question.
 
-[Training](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/scripts/08_more_data.py#L96-L132) · [Image API](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/src/durian_leaf/serve/api.py#L110) · [Results by source](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/models/durian_v3.json)
+[Run on CPU](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification#chạy-thử-trên-cpu) · [Training](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/scripts/08_more_data.py#L96-L132) · [Image API](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/src/durian_leaf/serve/api.py#L110) · [Results by source](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/models/durian_v3.json)
 
 ### [Khánh AI Notebook](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) · Searching PDFs with page references
 
@@ -27,7 +27,7 @@ We fine-tuned ConvNeXt-Tiny to distinguish 16 tree conditions. It classified **2
 
 We evaluated retrieval on 83 questions we labeled ourselves. The first result matched the requested section in **25 of 26 title searches**. For natural language questions, **12 of 20** had a relevant passage in the top five.
 
-[BM25 ranking](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/ai_notebook/pdf/search.py#L184-L260) · [Results by query type](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L40-L51) · [Failed query](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L108)
+[Run evaluation](https://github.com/giakhanh22102004abcd-cmyk/aio-main-#đo-lại) · [BM25 ranking](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/ai_notebook/pdf/search.py#L184-L260) · [Results by query type](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L40-L51) · [Failed query](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L108)
 
 ### [Nghe Tổ](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification) · Detecting signs of queen loss in hive audio
 
@@ -40,7 +40,7 @@ We combined logistic regression and random forests to analyze **118 hours of aud
 
 With only two removal events, we can’t yet tell how well the model would work at another apiary.
 
-[Compare all three evaluation splits](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/main/scripts/summarize_auroc.py)
+[Explore 29 recordings](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification#sổ-theo-dõi-trên-web) · [Compare all three evaluation splits](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/main/scripts/summarize_auroc.py)
 
 ## Software at B Productions
 

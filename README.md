@@ -19,7 +19,7 @@ Tại **B Productions**, tôi phụ trách nhóm AI, điều phối hai thành v
 
 Nhóm tôi tinh chỉnh ConvNeXt-Tiny để phân loại 16 tình trạng của cây. Mô hình phân loại đúng **2.569/2.637 ảnh kiểm thử (97,4%)**. Ở ngưỡng tin cậy 0,76, ứng dụng đề nghị chụp lại 52 ảnh. Cả bốn nguồn ảnh đều có mặt trong tập huấn luyện và kiểm thử, nên cần đánh giá thêm ở vườn mới.
 
-[Huấn luyện](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/scripts/08_more_data.py#L96-L132) · [API nhận ảnh](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/src/durian_leaf/serve/api.py#L110) · [Kết quả theo nguồn ảnh](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/models/durian_v3.json)
+[Chạy thử trên CPU](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification#chạy-thử-trên-cpu) · [Huấn luyện](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/scripts/08_more_data.py#L96-L132) · [API nhận ảnh](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/src/durian_leaf/serve/api.py#L110) · [Kết quả theo nguồn ảnh](https://github.com/giakhanh22102004abcd-cmyk/durian-leaf-disease-classification/blob/094d94c8680d4cbdda1e5016556e8be9fa9b2bb6/models/durian_v3.json)
 
 ### [Khánh AI Notebook](https://github.com/giakhanh22102004abcd-cmyk/aio-main-) · Tra cứu PDF và dẫn về trang gốc
 
@@ -27,7 +27,7 @@ Nhóm tôi tinh chỉnh ConvNeXt-Tiny để phân loại 16 tình trạng của 
 
 Nhóm tôi đánh giá hệ thống trên 83 câu hỏi tự gán nhãn. Khi người dùng tìm theo tên mục, kết quả đầu tiên đúng **25/26 lần**. Với câu hỏi tự nhiên, chỉ **12/20 câu** có ít nhất một đoạn đúng trong năm kết quả đầu.
 
-[Mã xếp hạng BM25](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/ai_notebook/pdf/search.py#L184-L260) · [Kết quả từng nhóm](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L40-L51) · [Ví dụ trả sai](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L108)
+[Chạy lại đánh giá](https://github.com/giakhanh22102004abcd-cmyk/aio-main-#đo-lại) · [Mã xếp hạng BM25](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/ai_notebook/pdf/search.py#L184-L260) · [Kết quả từng nhóm](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L40-L51) · [Ví dụ trả sai](https://github.com/giakhanh22102004abcd-cmyk/aio-main-/blob/e7ed545b3ad53ba7f7ed17da00a4286c1adb9bd4/docs/BENCHMARK.md#L108)
 
 ### [Nghe Tổ](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification) · Tìm dấu hiệu đàn ong mất chúa qua âm thanh
 
@@ -40,7 +40,7 @@ Nhóm tôi kết hợp hồi quy logistic và rừng ngẫu nhiên để phân t
 
 Dữ liệu chỉ có hai đợt lấy ong chúa, nên nhóm chưa thể kết luận mô hình sẽ hoạt động tốt ở trại khác.
 
-[Kiểm tra ba cách chia dữ liệu](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/main/scripts/summarize_auroc.py)
+[Nghe thử 29 bản ghi](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification#sổ-theo-dõi-trên-web) · [Kiểm tra ba cách chia dữ liệu](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/main/scripts/summarize_auroc.py)
 
 ## Phần mềm tại B Productions
 

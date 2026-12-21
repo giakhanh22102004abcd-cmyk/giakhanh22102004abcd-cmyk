@@ -1,63 +1,47 @@
-<img width="100%" src="assets/hive.svg" alt="Đặng Gia Khánh · Tìm vị trí AI Engineer Intern · Đà Nẵng">
+<a href="https://giakhanh22102004abcd-cmyk.github.io/#mo-hinh"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover/orchard-cover.png">
+  <img width="100%" src="assets/cover/orchard-loop.gif" alt="Ong bên hoa sầu riêng lúc chạng vạng. Mở mô hình vườn 3D.">
+</picture></a>
 
-<p align="center">
-  <a href="https://giakhanh22102004abcd-cmyk.github.io/">Portfolio</a> ·
-  <a href="https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf?v=8">CV (PDF)</a> ·
-  <a href="https://giakhanh22102004abcd-cmyk.github.io/bio/">Liên hệ</a> ·
-  <a href="https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk/blob/main/README.en.md">English</a>
-</p>
+# Đặng Gia Khánh
 
-Tôi là **Đặng Gia Khánh**, sinh viên năm cuối ngành Trí tuệ nhân tạo tại **Đại học FPT Đà Nẵng**, dự kiến tốt nghiệp tháng 9/2027. Tôi đang tìm vị trí **AI Engineer Intern**.
+Tôi đang tìm vị trí **AI Engineer Intern**. Tôi là sinh viên năm cuối ngành Trí tuệ nhân tạo tại **Đại học FPT Đà Nẵng**, dự kiến tốt nghiệp tháng 9/2027.
 
-Tại **B Productions**, tôi phụ trách nhóm AI. Chúng tôi đã xây dựng bốn công cụ giúp đồng nghiệp chấm công, theo dõi lịch thực tập, tra cứu tài liệu và duyệt từng cảnh video.
+<a href="https://giakhanh22102004abcd-cmyk.github.io/">Portfolio</a> · <a href="https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV.pdf?v=8">CV (PDF)</a> · <a href="https://giakhanh22102004abcd-cmyk.github.io/bio/">Liên hệ</a> · <a href="https://github.com/giakhanh22102004abcd-cmyk/giakhanh22102004abcd-cmyk/blob/main/README.en.md">English</a>
 
-<img width="100%" src="assets/stack.svg" alt="Python, scikit-learn, Flask, PostgreSQL, JavaScript, Google Apps Script, Go">
+Tôi phụ trách nhóm AI tại **B Productions**. Nhóm tôi đã xây dựng bốn công cụ giúp đồng nghiệp chấm công, theo dõi lịch thực tập, tra cứu tài liệu và duyệt từng cảnh video.
 
-## `$ ls projects/` · Dự án nổi bật
+## Dự án nổi bật
 
-<img width="100%" src="assets/results-vi.svg" alt="Kết quả đánh giá của ba dự án bên dưới">
-
-### [Nghe Tổ](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification) · Tổ ong nào cần kiểm tra trước?
+### [Nghe Tổ](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification) · Tìm dấu hiệu đàn ong mất chúa qua âm thanh
 
 *Trưởng nhóm đồ án tại FPT · Python, scikit-learn*
 
-Nhóm tôi phân tích **118 giờ ghi âm từ 4 tổ ong** để tìm dấu hiệu đàn mất chúa. Khi lần lượt giữ riêng từng tổ để kiểm thử, mô hình đạt [AUROC 0,81](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/4711ecf91bba69c08fac63520215ba71c43f4db8/reports/final.json#L28-L36). Khi giữ riêng cả một đợt lấy ong chúa, [AUROC giảm còn 0,59](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/4711ecf91bba69c08fac63520215ba71c43f4db8/reports/final.json#L419-L427). Hai đợt ghi âm chưa đủ để kết luận mô hình có thể áp dụng ở trại khác.
+Nhóm tôi phân tích **118 giờ ghi âm từ 4 tổ ong** để giúp người nuôi chọn tổ cần kiểm tra trước. Với mỗi tổ, chúng tôi dùng 12 giờ đầu làm mốc rồi tính điểm trung bình trượt trong 24 giờ.
 
-<details>
-<summary>Cách chọn mốc so sánh cho từng tổ</summary>
+- Khi nhóm lần lượt dùng từng tổ làm tập kiểm thử, mô hình đạt [AUROC 0,81](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/4711ecf91bba69c08fac63520215ba71c43f4db8/reports/final.json#L28-L36).
+- Khi để riêng cả một đợt lấy ong chúa, [AUROC giảm còn 0,59](https://github.com/giakhanh22102004abcd-cmyk/beehive-audio-classification/blob/4711ecf91bba69c08fac63520215ba71c43f4db8/reports/final.json#L419-L427).
 
-Với mỗi tổ, chúng tôi lấy âm thanh trong 12 giờ đầu làm mốc, sau đó tính điểm trung bình trượt trong 24 giờ.
+Dữ liệu chỉ có hai đợt lấy ong chúa, nên nhóm chưa thể kết luận mô hình sẽ hoạt động tốt ở trại khác.
 
-</details>
-
-### [AttendSift AI](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) · Hai người tên Quân, ai tăng ca?
+### [AttendSift AI](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI) · Chấm công từ tin nhắn Chatwork
 
 *Trưởng nhóm · Python, Flask, PostgreSQL*
 
-Khi tin nhắn tăng ca chỉ ghi “Quân”, AttendSift giữ lại tin gốc để nhân sự xác nhận. [Báo cáo kiểm thử ngày 21/10/2026](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI/blob/8e283a26d2b0e8a7f78453306e3547b2d151356e/docs/verification/chamcongmautrang-2026-10-21-phan-loai.json#L6-L7) ghi nhận 542 ca đạt và 1 ca bỏ qua.
-
-<details>
-<summary>Cách xử lý tin nhắn Chatwork khi trùng tên</summary>
-
-Danh sách nhân sự có cả Minh Quân và Đức Quân. [Ca kiểm thử này](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI/blob/8e283a26d2b0e8a7f78453306e3547b2d151356e/tests/test_public_regressions.py#L26-L47) cho thấy cách phần mềm xử lý hai dòng trong cùng một tin nhắn Chatwork.
+Nếu công ty có cả Minh Quân và Đức Quân, phần mềm ghi giờ tăng ca cho ai? [Ca kiểm thử](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI/blob/8e283a26d2b0e8a7f78453306e3547b2d151356e/tests/test_public_regressions.py#L26-L47) cho thấy cách hệ thống xử lý hai dòng trong cùng một tin nhắn.
 
 - `Minh Quân + Đức Quân OT 2h` → Ghi nhận 2 giờ cho mỗi người.
 - `Quân OT 1h` → Giữ lại tin gốc để nhân sự xác nhận trước khi chốt bảng công.
 
-</details>
+[Báo cáo kiểm thử ngày 21/10/2026](https://github.com/giakhanh22102004abcd-cmyk/AttendSift-AI/blob/8e283a26d2b0e8a7f78453306e3547b2d151356e/docs/verification/chamcongmautrang-2026-10-21-phan-loai.json#L6-L7) ghi nhận 542 ca đạt và 1 ca bỏ qua.
 
-### [TTS Manager](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) · Đếm đúng số buổi thực tập
+### [TTS Manager](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-) · Tính số buổi thực tập khi nghỉ giữa kỳ
 
 *Phụ trách chính · JavaScript, Google Apps Script, Go*
 
-Trên cùng bộ **20.000 lịch thực tập mô phỏng**, số trường hợp tính thừa buổi [giảm từ 379 xuống 0](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-/blob/5ffd35931f748595f1c2be519a29f9c43e0cb39d/kiem-chung/KET-QUA.md?plain=1#L22-L33). Bản web, ứng dụng máy tính và Apps Script đều khớp với bộ tính độc lập viết bằng Python.
+Khi đã qua ngày kết thúc dự kiến, ứng dụng từng ghi đủ 88 buổi cho cả người nghỉ giữa kỳ. Tôi sửa quy tắc để chỉ đếm đến ngày làm việc cuối cùng của từng người.
 
-<details>
-<summary>Vì sao ứng dụng từng tính thừa buổi?</summary>
-
-Sau ngày kết thúc dự kiến, ứng dụng từng báo đủ buổi cho cả người đã nghỉ giữa kỳ. Tôi sửa quy tắc để chỉ đếm đến ngày làm việc cuối cùng của từng người.
-
-</details>
+Trên cùng **20.000 lịch mô phỏng**, số lịch bị tính thừa buổi [giảm từ 379 xuống 0](https://github.com/giakhanh22102004abcd-cmyk/D-n-HR-Hoanh-/blob/5ffd35931f748595f1c2be519a29f9c43e0cb39d/kiem-chung/KET-QUA.md?plain=1#L22-L33). Bản web, ứng dụng máy tính và Apps Script đều cho kết quả khớp với bộ tính độc lập viết bằng Python.
 
 <details>
 <summary><strong>Xem thêm 5 dự án và 1 bài thực hành</strong></summary>
@@ -73,12 +57,10 @@ Sau ngày kết thúc dự kiến, ứng dụng từng báo đủ buổi cho c�
 
 </details>
 
-## `$ git log` · Hướng dẫn học sinh
+## Hướng dẫn học sinh
 
 Năm 2025, tôi phụ trách ban Mentor của **FPT U AI & Robotics Challenge**. Đội học sinh THPT tôi hướng dẫn giành hạng nhất vòng AI trong cuộc thi giữa 5 cơ sở.
 
-**Liên hệ** · [khanhdgqe180087@fpt.edu.vn](mailto:khanhdgqe180087@fpt.edu.vn) · [CV một cột](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf?v=8) · [Kinh nghiệm](https://giakhanh22102004abcd-cmyk.github.io/#ve-toi)
-<a href="https://giakhanh22102004abcd-cmyk.github.io/#mo-hinh"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover/orchard-cover.png">
-  <img width="100%" src="assets/cover/orchard-loop.gif" alt="Ong bên hoa sầu riêng lúc chạng vạng. Mở mô hình vườn 3D.">
-</picture></a>
+## Liên hệ
+
+[khanhdgqe180087@fpt.edu.vn](mailto:khanhdgqe180087@fpt.edu.vn) · [CV một cột](https://giakhanh22102004abcd-cmyk.github.io/assets/Dang-Gia-Khanh-CV-ATS.pdf?v=8) · [Kinh nghiệm](https://giakhanh22102004abcd-cmyk.github.io/#ve-toi)

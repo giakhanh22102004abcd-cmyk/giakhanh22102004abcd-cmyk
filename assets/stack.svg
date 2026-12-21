@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 154" width="960" height="154" font-family="monospace" fill="#ffe6c9">
+<defs>
+ <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#4c322c"/></pattern>
+ <radialGradient id="sun"><stop stop-color="#612315"/><stop offset="1" stop-color="#160f10"/></radialGradient>
+</defs>
+<rect width="960" height="154" rx="16" fill="#160f10"/>
+<rect x="1" y="1" width="958" height="152" rx="16" fill="url(#grid)" stroke="#613327"/>
+<text x="28" y="37" fill="#ff935c" font-size="20" text-anchor="start">$ ls stack/</text>
+<rect x="52" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="78" y="83" fill="#ffa261" font-size="24" text-anchor="middle">Py</text>
+<text x="78" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">Python</text>
+<rect x="186" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="212" y="83" fill="#ffa261" font-size="24" text-anchor="middle">sk</text>
+<text x="212" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">scikit-learn</text>
+<rect x="320" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="346" y="83" fill="#ffa261" font-size="24" text-anchor="middle">Fl</text>
+<text x="346" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">Flask</text>
+<rect x="454" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="480" y="83" fill="#ffa261" font-size="24" text-anchor="middle">Pg</text>
+<text x="480" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">PostgreSQL</text>
+<rect x="588" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="614" y="83" fill="#ffa261" font-size="24" text-anchor="middle">JS</text>
+<text x="614" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">JavaScript</text>
+<rect x="722" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="748" y="83" fill="#ffa261" font-size="24" text-anchor="middle">AS</text>
+<text x="748" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">Apps Script</text>
+<rect x="856" y="52" width="52" height="46" rx="8" fill="#402018" stroke="#9d4525"/><text x="882" y="83" fill="#ffa261" font-size="24" text-anchor="middle">Go</text>
+<text x="882" y="128" fill="#ffe7d9" font-size="17" text-anchor="middle">Go</text>
+</svg>

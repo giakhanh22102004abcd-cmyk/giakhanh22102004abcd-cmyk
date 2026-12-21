@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 182" width="960" height="182" font-family="monospace" fill="#ffe6c9">
+<defs>
+ <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#4c322c"/></pattern>
+ <radialGradient id="sun"><stop stop-color="#612315"/><stop offset="1" stop-color="#160f10"/></radialGradient>
+</defs>
+<rect width="960" height="182" rx="16" fill="#160f10"/>
+<rect x="1" y="1" width="958" height="180" rx="16" fill="url(#grid)" stroke="#613327"/>
+<text x="28" y="36" fill="#ff935c" font-size="19" text-anchor="start">$ cat results.log</text>
+<text x="30" y="76" fill="#ff935c" font-size="20" text-anchor="start">Nghe Tổ</text>
+<text x="30" y="118" fill="#fff3e5" font-size="30" text-anchor="start">0,81 / 0,59</text>
+<text x="30" y="151" fill="#efb99f" font-size="18" text-anchor="start">AUROC · theo tổ / đợt</text>
+<path transform="translate(248 67)" stroke="#ff7437" stroke-width="5" fill="none" d="M0 25h6l5 -14 7 30 6 -40 7 33 4 -9h9"/><path stroke="#663729" d="M322 54v106"/><text x="348" y="76" fill="#ff935c" font-size="20" text-anchor="start">AttendSift AI</text>
+<text x="348" y="118" fill="#fff3e5" font-size="30" text-anchor="start">542 + 1</text>
+<text x="348" y="151" fill="#efb99f" font-size="18" text-anchor="start">ca đạt + ca bỏ qua</text>
+<path transform="translate(566 67)" stroke="#ff7437" stroke-width="5" fill="none" d="M2 23l14 14 27 -30"/><path stroke="#663729" d="M640 54v106"/><text x="666" y="76" fill="#ff935c" font-size="20" text-anchor="start">TTS Manager</text>
+<text x="666" y="118" fill="#fff3e5" font-size="30" text-anchor="start">379 → 0</text>
+<text x="666" y="151" fill="#efb99f" font-size="18" text-anchor="start">tính thừa · 20k mô phỏng</text>
+<path transform="translate(884 67)" stroke="#ff7437" stroke-width="5" fill="none" d="M3 6l35 35m-26 0h26V15"/></svg>
